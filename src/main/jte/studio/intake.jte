@@ -22,7 +22,7 @@
 <main id="main" class="intake-layout" data-offer-prep-file-check data-review-active="${documentReviewMode}">
     <aside class="intake-scene" aria-label="Start with an address">
         <img src="/images/studio/intake-room-v1.webp" alt="" fetchpriority="high" width="1024" height="1536">
-        <div class="intake-scene__copy"><p class="studio-overline">Free septic record help</p><h2>Find the record.<br>Know your next step.</h2><p>Start with an address.<br>Get the records and answers we find.</p><a href="#intake-form" class="intake-mobile-link">Start my free request <span aria-hidden="true">↓</span></a></div>
+        <div class="intake-scene__copy"><p class="studio-overline">Free septic record help</p><h2>Find the record.<br>Know your next step.</h2><p>${"/randolph-county-nc-septic-records-no-address/".equals(closingRiskCheckForm.getSourcePageHintValue()) ? "Start with your road and parcel number." : "Start with an address."}<br>Get the records and answers we find.</p><a href="#intake-form" class="intake-mobile-link">Start my free request <span aria-hidden="true">↓</span></a></div>
         <p class="intake-scene__note">Free research and results. No paid unlock.</p>
     </aside>
     <section class="intake-workspace" id="intake-form" aria-labelledby="intake-title">
@@ -39,7 +39,7 @@
         </div>
     @else
         <h1 id="intake-title">${documentReviewMode ? "Send the file. We’ll answer the questions it raises." : RecordHelpEntry.fromSource(closingRiskCheckForm.getSourceContextValue()).title()}</h1>
-        <p class="intake-intro">${documentReviewMode ? "Share the source file and address. Get our explanation, free." : RecordHelpEntry.fromSource(closingRiskCheckForm.getSourceContextValue()).description()}</p>
+        <p class="intake-intro">${"/randolph-county-nc-septic-records-no-address/".equals(closingRiskCheckForm.getSourcePageHintValue()) ? "No assigned street address? Give us the road name and parcel number. We’ll check available records for free." : documentReviewMode ? "Share the source file and address. Get our explanation, free." : RecordHelpEntry.fromSource(closingRiskCheckForm.getSourceContextValue()).description()}</p>
         @if (StudioProofSelection.fromSource(closingRiskCheckForm.getSourcePageHintValue()) != null)
         <div class="intake-handoff intake-handoff--case"><p class="studio-overline">Inspired by an investigation</p><p>Case reference: <a href="${closingRiskCheckForm.getSourcePageHintValue()}">${StudioProofSelection.fromSource(closingRiskCheckForm.getSourcePageHintValue()).place()} ↗</a></p><small>Included with your request. Your property needs its own investigation.</small></div>
         @endif
@@ -70,7 +70,11 @@
             <input type="hidden" name="ctaContextHint" value="${closingRiskCheckForm.getCtaContextHint()}" data-record-help-cta-context>
             <input type="hidden" name="recordType" value="septic">
             <div class="intake-fields">
+                @if ("/randolph-county-nc-septic-records-no-address/".equals(closingRiskCheckForm.getSourcePageHintValue()))
+                <label class="intake-full" for="field-propertyAddress">Road name and parcel number (or assigned address)<input id="field-propertyAddress" name="propertyAddress" value="${closingRiskCheckForm.getPropertyAddressValue()}" autocomplete="off" placeholder="Oak Road, parcel 1234567890" required minlength="8" maxlength="220"></label>
+                @else
                 <label class="intake-full" for="field-propertyAddress">Property address<input id="field-propertyAddress" name="propertyAddress" value="${closingRiskCheckForm.getPropertyAddressValue()}" autocomplete="street-address" placeholder="Street address, city and ZIP code" required minlength="8" maxlength="220"></label>
+                @endif
                 <label class="intake-full" for="field-helpPurpose">What do you need help with?<select id="field-helpPurpose" name="helpPurpose" required><option value="">Choose one</option><option value="location" selected="${"location".equals(closingRiskCheckForm.getHelpPurpose())}">Tank or drain-field location</option><option value="inspection" selected="${"inspection".equals(closingRiskCheckForm.getHelpPurpose())}">Inspection or buying / selling</option><option value="pumping" selected="${"pumping".equals(closingRiskCheckForm.getHelpPurpose())}">Pumping or maintenance</option><option value="repair" selected="${"repair".equals(closingRiskCheckForm.getHelpPurpose())}">Current problem or repair</option><option value="building" selected="${"building".equals(closingRiskCheckForm.getHelpPurpose())}">Addition or new installation</option><option value="records" selected="${"records".equals(closingRiskCheckForm.getHelpPurpose())}">Record copies only</option><option value="unsure" selected="${"unsure".equals(closingRiskCheckForm.getHelpPurpose())}">Not sure yet</option></select></label>
                 <label for="field-stateCode">State<select id="field-stateCode" name="stateCode" required><option value="">Select state</option>@for (var state : states)<option value="${state.stateCode()}" selected="${state.stateCode().equals(closingRiskCheckForm.getStateCode())}">${state.stateName()}</option>@endfor</select></label>
                 <label for="field-email">Email<input id="field-email" name="email" type="email" value="${closingRiskCheckForm.getEmailValue()}" autocomplete="email" placeholder="you@example.com" required maxlength="160"></label>

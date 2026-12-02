@@ -1058,6 +1058,30 @@ class SepticApplicationTests {
 	}
 
 	@Test
+	void randolphParcelWithoutStreetAddressIsAccepted() throws Exception {
+		mockMvc.perform(post("/offer-prep-septic-file-check/")
+				.with(request -> { request.setRemoteAddr("192.0.2.37"); return request; })
+				.param("fullName", "Taylor Buyer")
+				.param("helpPurpose", "records")
+				.param("email", "randolphlot@example.com")
+				.param("phone", "(336) 555-0137")
+				.param("transactionRole", "buyer")
+				.param("propertyAddress", "Oak Road, parcel 1234567890")
+				.param("stateCode", "NC")
+				.param("recordType", "septic")
+				.param("researchGoal", "original_documents")
+				.param("countyName", "Randolph County")
+				.param("sourcePageHint", "/randolph-county-nc-septic-records-no-address/")
+				.param("recordStatus", "conflicting")
+				.param("concern", "Need to confirm the approved bedroom count.")
+				.param("deadline", LocalDate.now().plusDays(5).toString())
+				.param("consentAccepted", "true"))
+				.andExpect(status().isOk())
+				.andExpect(content().string(org.hamcrest.Matchers.containsString("data-closing-risk-request-success")))
+				.andExpect(content().string(org.hamcrest.Matchers.containsString("Your record investigation is in.")));
+	}
+
+	@Test
 	void closingRiskBetaValidatesAndPersistsQualifiedDemand() throws Exception {
 		mockMvc.perform(post("/offer-prep-septic-file-check/")
 				.param("fullName", "Taylor Buyer")

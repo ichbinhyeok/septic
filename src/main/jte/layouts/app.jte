@@ -161,6 +161,13 @@
                 </section>
             @endif
             ${content}
+            @if (page.canonicalUrl() != null && (page.canonicalUrl().endsWith("/septic-records-checklist/north-carolina/randolph-county/") || page.canonicalUrl().endsWith("/north-carolina-septic-permit-lookup/") || page.canonicalUrl().endsWith("/septic-records-checklist/north-carolina/")))
+                <p style="max-width:72rem;margin:1.5rem auto;padding:0 1.25rem"><a href="/randolph-county-nc-septic-records-no-address/">How to Find Septic Records for a Lot With No Address in Randolph County, NC →</a></p>
+                <p style="max-width:72rem;margin:1.5rem auto;padding:0 1.25rem"><a href="/randolph-county-nc-find-septic-tank/">How to Find Your Septic Tank in Randolph County, NC →</a></p>
+            @endif
+            @if (page.canonicalUrl() != null && (page.canonicalUrl().endsWith("/septic-records-checklist/north-carolina/orange-county/") || page.canonicalUrl().endsWith("/north-carolina-septic-permit-lookup/") || page.canonicalUrl().endsWith("/septic-records-checklist/north-carolina/")))
+                <p style="max-width:72rem;margin:1.5rem auto;padding:0 1.25rem"><a href="/orange-county-nc-pool-septic-site-plan/">Moving a Pool on a Septic Lot in Orange County, NC →</a></p>
+            @endif
         </main>
 
         <footer class="site-footer">
