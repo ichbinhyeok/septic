@@ -255,8 +255,13 @@
                                 </select>
                             </label>
                             <label class="field--full">
-                                <span>Property address</span>
-                                <input type="text" name="propertyAddress" value="${closingRiskCheckForm.getPropertyAddressValue()}" autocomplete="street-address" maxlength="220" placeholder="123 Main St, City, ST 12345" required>
+                                @if ("/randolph-county-nc-septic-records-no-address/".equals(closingRiskCheckForm.getSourcePageHintValue()))
+                                    <span>Road name and parcel number (or assigned address)</span>
+                                    <input type="text" name="propertyAddress" value="${closingRiskCheckForm.getPropertyAddressValue()}" minlength="8" maxlength="220" placeholder="No address, Oak Road, parcel 1234567890" required>
+                                @else
+                                    <span>Property address</span>
+                                    <input type="text" name="propertyAddress" value="${closingRiskCheckForm.getPropertyAddressValue()}" autocomplete="street-address" maxlength="220" placeholder="123 Main St, City, ST 12345" required>
+                                @endif
                             </label>
                             <label>
                                 <span>State</span>

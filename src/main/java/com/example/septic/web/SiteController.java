@@ -747,6 +747,31 @@ public class SiteController {
                 .body(body);
     }
 
+    @GetMapping("/randolph-county-nc-find-septic-tank/")
+    public String randolphTankGuide(Model model) {
+        model.addAttribute("page", new PageMeta("How to Find Your Septic Tank in Randolph County, NC",
+                "Ask Randolph County for the installation sketch, check which wall and tank edge it shows, and learn when to have the lids located on site.",
+                seoService.absoluteUrl("/randolph-county-nc-find-septic-tank/"), "index,follow",
+                seoService.absoluteUrl("/nc-tank.webp"), java.util.List.of()));
+        return "pages/nc-tank";
+    }
+
+    @GetMapping("/randolph-county-nc-septic-records-no-address/")
+    public String randolphGuide(Model model) {
+        model.addAttribute("page", new PageMeta("How to Find Septic Records for a Lot With No Address in Randolph County, NC", "Randolph County ePermits can't search lots without an assigned address. Here's what to ask the seller and Environmental Health before you buy.",
+                seoService.absoluteUrl("/randolph-county-nc-septic-records-no-address/"), "index,follow",
+                seoService.absoluteUrl("/nc-randolph.webp"), java.util.List.of()));
+        return "pages/nc-randolph";
+    }
+
+    @GetMapping("/orange-county-nc-pool-septic-site-plan/")
+    public String orangeGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Moving a Pool on a Septic Lot in Orange County, NC", "Changed your pool location? Compare the revised layout with the septic sketch and the plans on file with Orange County and your local planning office.",
+                seoService.absoluteUrl("/orange-county-nc-pool-septic-site-plan/"), "index,follow",
+                seoService.absoluteUrl("/nc-orange.webp"), java.util.List.of()));
+        return "pages/nc-orange";
+    }
+
     @GetMapping({"/offer-prep-septic-file-check", "/offer-prep-septic-file-check/"})
     public String offerPrepSepticFileCheck(
             @RequestParam(name = "mode", required = false) String mode,

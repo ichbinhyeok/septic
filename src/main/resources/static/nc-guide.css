@@ -1,0 +1,29 @@
+.nc-guide { max-width:1200px; margin:auto; padding:24px clamp(18px,4vw,52px) 80px; color:#193c34; font-size:18px; line-height:1.68 }
+.nc-guide nav,.nc-guide figcaption,.nc-guide .nc-note { font-size:14px; line-height:1.55; color:#496159 }
+.nc-guide a { color:#126150; text-decoration:underline; text-underline-offset:3px }
+.nc-guide header { display:grid; grid-template-columns:1fr 1.12fr; gap:5%; align-items:center; padding:44px 0; border-bottom:1px solid #becfc5 }
+.nc-guide small { text-transform:uppercase; letter-spacing:.09em; font-size:12px; font-weight:750; color:#91441e }
+.nc-guide h1,.nc-guide h2 { font-family:Georgia,serif; font-weight:500; letter-spacing:-.035em; line-height:1.12; color:#133a31; text-wrap:balance }
+.nc-guide h1 { margin:12px 0 20px; font-size:clamp(35px,4.2vw,58px) }
+.nc-guide h2 { margin:42px 0 18px; font-size:clamp(28px,3vw,37px) }
+.nc-guide p { font-size:inherit; line-height:inherit; color:inherit; margin:0 0 18px }
+.nc-guide .nc-note { margin:10px 0 0 }
+.nc-guide figure { margin:0 }
+.nc-guide img { display:block; width:100%; aspect-ratio:3/2; border-radius:10px; border:1px solid #c6c5ae }
+.nc-guide figcaption { margin-top:12px }
+.nc-guide .nc-button,.nc-script button { display:inline-block; background:#175644; color:white; padding:13px 21px; text-decoration:none; border:0; border-radius:8px; font:600 16px/1.5 system-ui; cursor:pointer }
+.nc-guide .nc-button:hover,.nc-script button:hover { background:#103d31 }
+.nc-script button[hidden] { display:none }
+.nc-body { max-width:710px; margin:36px auto 0 }
+.nc-script,.nc-help { padding:clamp(20px,3vw,34px); margin:26px 0; background:#edf3ed; border-left:4px solid #367964 }
+.nc-help { margin-top:40px; border:1px solid #bfd2c4; border-radius:12px }
+.nc-help h2 { margin-top:0 }
+.nc-guide dl div { display:grid; grid-template-columns:1fr 2fr; gap:24px; padding:18px 0; border-top:1px solid #becfc5 }
+.nc-guide dt { font-weight:700 }
+.nc-guide dd { margin:0 }
+@media(max-width:800px) {
+  .nc-guide header,.nc-guide dl div { grid-template-columns:minmax(0,1fr); gap:8px }
+  .nc-guide header { gap:24px; padding:24px 0 }
+  .nc-guide { font-size:17px }
+  .nc-guide .nc-button { display:block; text-align:center }
+}
