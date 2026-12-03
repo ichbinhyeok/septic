@@ -42,6 +42,7 @@
                     <header>
                         <span class="eyebrow">Popular county permit searches</span>
                         <h2 id="nc-priority-routes-title">Go straight to the county file route</h2>
+                        <p>Looking up a Henderson County septic permit? The county has two searches. <a href="/septic-records-checklist/north-carolina/henderson-county/#henderson-archive" data-track-click="nav" data-track-source-context="nc_permit_henderson_archive" data-track-target-type="guide">Choose the database for your installation year</a>, including what to try for a 1979–1983 property.</p>
                         <p>These county pages explain the official portal, form, email, or phone path and what to do when the first search is empty.</p>
                     </header>
                     <nav class="nc-priority-routes__links" aria-label="Popular North Carolina county septic permit lookups">
