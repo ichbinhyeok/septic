@@ -99,6 +99,9 @@
                 <div>
                     <span class="eyebrow">What happens next</span>
                     <h2>Use the office that owns this property file</h2>
+                    @if ("NC".equals(state.stateCode()))
+                        <p>If you need the tank location at a Randolph County home, <a href="/randolph-county-nc-find-septic-tank/" data-track-click="nav" data-track-source-context="nc_state_tank_location" data-track-target-type="guide">see how to read the installation sketch</a> and what to do when the house has changed.</p>
+                    @endif
                     @if (stateRecordsSearchResponse != null)
                         <p>${stateRecordsSearchResponse.summary()}</p>
                     @else

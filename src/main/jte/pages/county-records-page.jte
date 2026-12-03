@@ -67,6 +67,14 @@
             @endif
         </div>
         <div class="county-record-start__route">
+                    @if ("NC".equals(state.stateCode()) && "henderson-county".equals(countyPage.countySlug()))
+                        <section id="henderson-archive">
+                            <h2>Which Henderson County permit search covers your home?</h2>
+                            <p>Start with the installation or repair year. The county lists its modern portal for 2004 onward and its legacy archive for 1968–2004. For a 2004 file, check both. A newer repair can have a separate entry from the original installation.</p>
+                            <p>The county says many 1979–1983 records are missing. If you get an empty result, note the database and search terms you tried before requesting a file check. <a href="https://www.hendersoncountync.gov/health/page/search-septic-well-permits">Open the county’s two permit searches</a>.</p>
+                            <a href="${RecordHelpEntry.of("missing").link("/septic-records-checklist/north-carolina/henderson-county/", "NC", "Henderson County")}" data-record-help-cta data-track-click="nav" data-track-source-context="henderson_archive_gap" data-track-target-type="lead_form">Get help with my missing permit →</a>
+                        </section>
+                    @endif
             @if (thurstonDrawingSearch)
                 <p class="county-record-start__identifiers"><strong>Find the filed septic drawing</strong>Use your street address to get the 11-digit tax parcel number. If you already have it, start with the permit search.</p>
                 <ol class="county-record-start__steps">
