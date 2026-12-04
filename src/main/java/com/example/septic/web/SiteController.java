@@ -764,6 +764,14 @@ public class SiteController {
         return "pages/nc-randolph";
     }
 
+    @GetMapping("/orange-county-nc-bonus-room-septic-bedroom/")
+    public String orangeBonusRoomGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Does a Bonus Room Count as a Septic Bedroom in Orange County, NC?",
+                "Compare the bedroom count on your septic permit with a proposed bonus room and choose the right question for Orange County Environmental Health.",
+                seoService.absoluteUrl("/orange-county-nc-bonus-room-septic-bedroom/"), "index,follow", java.util.List.of()));
+        return "pages/nc-bonus-room";
+    }
+
     @GetMapping("/orange-county-nc-pool-septic-site-plan/")
     public String orangeGuide(Model model) {
         model.addAttribute("page", new PageMeta("Moving a Pool on a Septic Lot in Orange County, NC", "Changed your pool location? Compare the revised layout with the septic sketch and the plans on file with Orange County and your local planning office.",
