@@ -67,6 +67,21 @@
             @endif
         </div>
         <div class="county-record-start__route">
+            @if ("NC".equals(state.stateCode()) && "harnett-county".equals(countyPage.countySlug()))
+                <section id="lookup-by-address">
+                    <h2>Look up a Harnett County septic permit by address</h2>
+                    <p>Find the house on <a href="https://www.harnett.org/gis/">Harnett County GIS</a> using the street number and road name. Select the parcel containing the house and copy its PIN and PID as labeled. The county’s GIS page links to its Permit Search App under the question about septic permits.</p>
+                    <dl>
+                        <dt>The map shows the property but no septic drawing</dt>
+                        <dd>Open the permit search for that parcel. Save any septic permit number and date. A parcel outline alone cannot locate the tank or drainfield.</dd>
+                        <dt>The result is a building permit</dt>
+                        <dd>Keep the number as a reference. Ask Environmental Health for the wastewater installation drawing and later repair records associated with the same parcel.</dd>
+                        <dt>The address returns several homes or the app will not open</dt>
+                        <dd>Give Environmental Health the street address, parcel identifiers and the specific home you mean. Call <a href="tel:+19108937547">910-893-7547</a> and ask which records they can search for that system.</dd>
+                    </dl>
+                    <p>Have a parcel or permit number but still need the drawing? <a href="${RecordHelpEntry.of("location").link("/septic-records-checklist/north-carolina/harnett-county/", "NC", "Harnett County")}" data-record-help-cta data-track-click="nav" data-track-source-context="harnett_address_sketch" data-track-target-type="lead_form">Ask us to find the septic layout</a>. If you need someone to locate it in the yard, mention that in your request.</p>
+                </section>
+            @endif
                     @if ("NC".equals(state.stateCode()) && "henderson-county".equals(countyPage.countySlug()))
                         <section id="henderson-archive">
                             <h2>Which Henderson County permit search covers your home?</h2>
