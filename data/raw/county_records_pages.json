@@ -15762,18 +15762,18 @@
       "countyName": "Harnett County",
       "countySlug": "harnett-county",
       "title": "Harnett County North Carolina Septic Records Checklist and Permit Lookup",
-      "metaDescription": "Harnett County septic records checklist and permit lookup with Existing Septic Tank Instructions, Improvement Permit and/or Authorization to Construct, and central permitting routing before you trust a rural NC system story.",
+      "metaDescription": "Look up a Harnett County septic permit by address, match the parcel in GIS, and request an installation drawing when the permit search returns only a building record.",
       "introCopy": "In Harnett County, the county exposes both the intake and the existing-system lane. The environmental health applications page links Existing Septic Tank Instructions, the health department names the On Site Wastewater Section, and the residential land use application sends owners to the Environmental Health Department for Improvement Permit and/or Authorization to Construct when a new septic system is involved.",
       "uniqueAngle": "Harnett County is an existing-system-instructions county. The real branch is whether the parcel can ride an existing-tank path or whether it needs a fresh Improvement Permit and/or Authorization to Construct through central permitting.",
       "targetReader": "Best for Harnett County buyers, owners, and rural permit applicants who need to know whether the next move is existing-system verification, central permitting intake, or a full new-septic authorization path.",
       "officeLabel": "Harnett County Environmental Health Applications",
       "officeUrl": "https://www.harnett.org/permits/environmental-health-applications-.asp",
-      "recordsLabel": "Open Harnett County residential land use application",
-      "recordsUrl": "https://www.harnett.org/permits/downloads/residential-land-use-application.pdf",
+      "recordsLabel": "Open the Harnett County Permit Search App",
+      "recordsUrl": "https://gis.harnett.org/portal/apps/experiencebuilder/experience/?id=b728dcdc362446828e5abda5c1983f17",
       "contactLine": "Harnett County Central Permitting | 910-893-7525 | Lillington NC",
       "decisionSteps": [
-        "Start with the county environmental health applications page and verify whether the parcel is in the Existing Septic Tank Instructions lane or a new-system lane.",
-        "Use the residential land use packet next because Harnett sends owners to the Environmental Health Department for Improvement Permit and/or Authorization to Construct when septic work is involved.",
+        "Look up the street number and road name in Harnett County GIS. Copy the parcel identifiers from the lot containing the house.",
+        "Use the county Permit Search App to look for septic permits associated with the property. Check the record type and any available drawings. If you can only find a building permit or parcel entry, ask Environmental Health at 910-893-7547 for the installation and repair file.",
         "If the property leans on an older system story, review the existing-system application path closely because Harnett treats parcel identity and authorization as part of the intake and not as an afterthought."
       ],
       "recordsToRequest": [
