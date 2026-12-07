@@ -764,6 +764,30 @@ public class SiteController {
         return "pages/nc-randolph";
     }
 
+    @GetMapping("/buncombe-county-99999-septic-permit/")
+    public String buncombePlaceholderGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Why Your Buncombe County Septic Permit Says 99999",
+                "A Buncombe County septic permit can show 99999 even after a house gets an address. Use the case number, parcel history and sketch to check which lot it covers.",
+                seoService.absoluteUrl("/buncombe-county-99999-septic-permit/"), "index,follow", java.util.List.of()));
+        return "pages/buncombe-county-99999-septic-permit";
+    }
+
+    @GetMapping("/randolph-county-replacement-mobile-home-septic/")
+    public String randolphReplacementGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Can a Replacement Mobile Home Use the Old Septic System in Randolph County, NC?",
+                "Before ordering a replacement home, check the approved bedroom count and learn how Randolph County evaluates a reconnection when the old permit is missing.",
+                seoService.absoluteUrl("/randolph-county-replacement-mobile-home-septic/"), "index,follow", java.util.List.of()));
+        return "pages/randolph-county-replacement-mobile-home-septic";
+    }
+
+    @GetMapping("/randolph-county-move-house-after-septic-permit/")
+    public String randolphLayoutGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Moving Your House Site After Septic Approval in Randolph County, NC",
+                "The builder wants to shift the house after septic approval. Compare the approved and proposed footprints and find the county review for a pre-installation change.",
+                seoService.absoluteUrl("/randolph-county-move-house-after-septic-permit/"), "index,follow", java.util.List.of()));
+        return "pages/randolph-county-move-house-after-septic-permit";
+    }
+
     @GetMapping("/orange-county-nc-bonus-room-septic-bedroom/")
     public String orangeBonusRoomGuide(Model model) {
         model.addAttribute("page", new PageMeta("Does a Bonus Room Count as a Septic Bedroom in Orange County, NC?",

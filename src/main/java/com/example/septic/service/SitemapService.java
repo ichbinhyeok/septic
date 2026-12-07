@@ -177,6 +177,9 @@ public class SitemapService {
     public String sitemapXml() {
         List<SitemapEntry> entries = new ArrayList<>();
         entries.add(entry(seoService.absoluteUrl("/randolph-county-nc-septic-records-no-address/"), "2026-12-03"));
+        entries.add(entry(seoService.absoluteUrl("/buncombe-county-99999-septic-permit/"), "2026-12-07"));
+        entries.add(entry(seoService.absoluteUrl("/randolph-county-replacement-mobile-home-septic/"), "2026-12-07"));
+        entries.add(entry(seoService.absoluteUrl("/randolph-county-move-house-after-septic-permit/"), "2026-12-07"));
         entries.add(entry(seoService.absoluteUrl("/orange-county-nc-pool-septic-site-plan/"), "2026-12-03"));
         entries.add(entry(seoService.absoluteUrl("/randolph-county-nc-find-septic-tank/"), "2026-12-03"));
         entries.add(entry(seoService.absoluteUrl("/orange-county-nc-bonus-room-septic-bedroom/"), "2026-12-04"));
