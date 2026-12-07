@@ -27,3 +27,8 @@
   .nc-guide { font-size:17px }
   .nc-guide .nc-button { display:block; text-align:center }
 }
+
+.nc-comparison { width:100%; border-collapse:collapse; margin:22px 0 }
+.nc-comparison th,.nc-comparison td { padding:12px 8px; border-bottom:1px solid #becfc5; text-align:left; vertical-align:top }
+.nc-comparison thead { background:#edf3ed }
+.nc-guide img.nc-wide-plan { height:auto; aspect-ratio:auto }

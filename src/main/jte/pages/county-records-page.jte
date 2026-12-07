@@ -67,6 +67,17 @@
             @endif
         </div>
         <div class="county-record-start__route">
+            @if ("NC".equals(state.stateCode()) && "buncombe-county".equals(countyPage.countySlug()))
+                <ul>
+                    <li><a href="/buncombe-county-99999-septic-permit/">Why a septic permit shows 99999 on your road</a></li>
+                </ul>
+            @endif
+            @if ("NC".equals(state.stateCode()) && "randolph-county".equals(countyPage.countySlug()))
+                <ul>
+                    <li><a href="/randolph-county-replacement-mobile-home-septic/">Replacing a mobile home on an existing septic system</a></li>
+                    <li><a href="/randolph-county-move-house-after-septic-permit/">Changing your house location after septic approval</a></li>
+                </ul>
+            @endif
             @if ("NC".equals(state.stateCode()) && "harnett-county".equals(countyPage.countySlug()))
                 <section id="lookup-by-address">
                     <h2>Look up a Harnett County septic permit by address</h2>
