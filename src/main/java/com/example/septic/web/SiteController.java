@@ -764,6 +764,23 @@ public class SiteController {
         return "pages/nc-randolph";
     }
 
+    @GetMapping("/randolph-county-subdivide-land-existing-septic/")
+    public String randolphSubdivisionGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Splitting Land With an Existing Septic System in Randolph County, NC",
+                "Before you settle on a new lot line, compare the proposed plat with the septic drawing for the house you’re keeping. Here’s what Randolph County asks owners to bring.",
+                seoService.absoluteUrl("/randolph-county-subdivide-land-existing-septic/"), "index,follow", java.util.List.of()));
+        return "pages/randolph-county-subdivide-land-existing-septic";
+    }
+
+    @GetMapping("/randolph-county-septic-repair-permit/")
+    public String randolphRepairGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Do You Need a Septic Repair Permit in Randolph County, NC?",
+                "Compare a pumping or pipe-repair quote with a tank or drainfield replacement. See which work Randolph County treats as maintenance and when to ask for a repair permit.",
+                seoService.absoluteUrl("/randolph-county-septic-repair-permit/"), "index,follow", java.util.List.of()));
+        return "pages/randolph-county-septic-repair-permit";
+    }
+
+
     @GetMapping("/buncombe-county-99999-septic-permit/")
     public String buncombePlaceholderGuide(Model model) {
         model.addAttribute("page", new PageMeta("Why Your Buncombe County Septic Permit Says 99999",

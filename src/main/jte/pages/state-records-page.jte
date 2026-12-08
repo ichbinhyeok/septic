@@ -105,6 +105,8 @@
                     @if ("NC".equals(state.stateCode()))
                         <p>Finishing a bonus room in Orange County? <a href="/orange-county-nc-bonus-room-septic-bedroom/">Compare your septic permit with the proposed bedroom count</a>.</p>
                         <p>If you need the tank location at a Randolph County home, <a href="/randolph-county-nc-find-septic-tank/" data-track-click="nav" data-track-source-context="nc_state_tank_location" data-track-target-type="guide">see how to read the installation sketch</a> and what to do when the house has changed.</p>
+                        <p>Splitting off land in Randolph County? <a href="/randolph-county-subdivide-land-existing-septic/">Compare the proposed lot line with the drainfield and repair area</a> before finalizing the plat.</p>
+                        <p>If a Randolph County contractor recommends replacing the tank, <a href="/randolph-county-septic-repair-permit/">check which work needs a repair permit</a> and which record to request afterward.</p>
                     @endif
                     @if (stateRecordsSearchResponse != null)
                         <p>${stateRecordsSearchResponse.summary()}</p>
