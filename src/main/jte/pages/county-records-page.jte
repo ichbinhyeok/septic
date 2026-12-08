@@ -80,6 +80,26 @@
                     <li><a href="/randolph-county-move-house-after-septic-permit/">Changing your house location after septic approval</a></li>
                 </ul>
             @endif
+            @if ("NC".equals(state.stateCode()) && "davidson-county".equals(countyPage.countySlug()))
+                <section id="find-the-installed-system">
+                    <h2>Find the septic record for a Davidson County, NC home</h2>
+                    <p>Start with <a href="https://webgis.co.davidson.nc.us/davidsongis/">Davidson County WebGIS</a>. Search by street address or parcel number, select the lot containing the house, and open its well and septic documents. Write down the parcel number before opening a scan. Compare the road, lot number and house location on the drawing with the home you are checking.</p>
+                    <h3>Which page tells you what was installed?</h3>
+                    <dl>
+                        <dt>An improvement permit is the only page in the file</dt>
+                        <dd>It describes the site's suitability for the proposed system. For an existing house, ask for the operation permit and installation sketch. Include the improvement permit number so staff can follow the same file.</dd>
+                        <dt>You found an authorization to construct or a repair authorization</dt>
+                        <dd>Check the proposed work and issue date. If a seller says the field was replaced, ask for the inspection or completion record for that repair. A dated approval to do the work leaves the installation date open.</dd>
+                        <dt>The map shows your parcel, but the septic documents are missing or describe another lot</dt>
+                        <dd>Keep the parcel number and note exactly which document you need. Use the <a href="https://lf.davidsoncountync.gov/Forms/EHRecordsRequest">Environmental Health records request</a>. Select <strong>Septic System</strong> and supply the owner name, parcel number, property address and your contact details. The form also has space for former owners and repair information.</dd>
+                    </dl>
+                    <p>For example, if the map shows two houses on one parcel and the drawing shows only one, tell staff which house you mean. Ask: “Does this operation permit cover the dwelling at my address, and is there a later repair drawing for its field?” The county form advises allowing up to two business days for the request. See the <a href="https://www.co.davidson.nc.us/205/Environmental-Health">county’s records and permit links</a> and its <a href="https://www.co.davidson.nc.us/DocumentCenter/View/165/Septic-Tank-Permitting-Information-PDF">explanation of permit types</a>.</p>
+                    <p>Have the parcel number and a scan you cannot match? <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/davidson-county/", "NC", "Davidson County")}" data-record-help-cta data-track-click="nav" data-track-source-context="davidson_nc_scan_review" data-track-target-type="lead_form">Ask SepticPath to review the record for free</a>. Include the file date and the detail that differs. If you also want someone to locate the system on site, mention that separately.</p>
+                </section>
+            @endif
+            @if ("TN".equals(state.stateCode()) && "davidson-county".equals(countyPage.countySlug()))
+                <p>Looking for a property in Lexington, North Carolina? <a href="/septic-records-checklist/north-carolina/davidson-county/#find-the-installed-system">Search Davidson County, NC septic records</a>.</p>
+            @endif
             @if ("NC".equals(state.stateCode()) && "harnett-county".equals(countyPage.countySlug()))
                 <section id="lookup-by-address">
                     <h2>Look up a Harnett County septic permit by address</h2>

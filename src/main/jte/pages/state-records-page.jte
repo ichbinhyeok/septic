@@ -100,6 +100,7 @@
                     <span class="eyebrow">What happens next</span>
                     <h2>Use the office that owns this property file</h2>
                     @if ("NC".equals(state.stateCode()))
+                        <p>Checking an existing home in Davidson County? <a href="/septic-records-checklist/north-carolina/davidson-county/#find-the-installed-system">Find the parcel’s septic file and check which page documents installation</a>.</p>
                         <p>Searching in Harnett County? <a href="/septic-records-checklist/north-carolina/harnett-county/#lookup-by-address" data-track-click="nav" data-track-source-context="nc_state_harnett_address" data-track-target-type="guide">Look up the property by address and check whether the permit includes a septic drawing</a>.</p>
                     @endif
                     @if ("NC".equals(state.stateCode()))
