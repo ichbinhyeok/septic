@@ -74,6 +74,8 @@
             @endif
             @if ("NC".equals(state.stateCode()) && "randolph-county".equals(countyPage.countySlug()))
                 <ul>
+                    <li><a href="/randolph-county-subdivide-land-existing-septic/">Splitting a parcel with an existing septic system</a></li>
+                    <li><a href="/randolph-county-septic-repair-permit/">Does your septic repair quote require a permit?</a></li>
                     <li><a href="/randolph-county-replacement-mobile-home-septic/">Replacing a mobile home on an existing septic system</a></li>
                     <li><a href="/randolph-county-move-house-after-septic-permit/">Changing your house location after septic approval</a></li>
                 </ul>
