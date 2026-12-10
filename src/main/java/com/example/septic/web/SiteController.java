@@ -772,6 +772,14 @@ public class SiteController {
         return "pages/randolph-county-subdivide-land-existing-septic";
     }
 
+    @GetMapping("/guilford-county-septic-pump-inspection/")
+    public String guilfordPumpInspectionGuide(Model model) {
+        model.addAttribute("page", new PageMeta("Guilford County Septic Pump Inspection Schedule",
+                "Find the inspection interval for your Guilford County pump system and learn which record to ask for when the seller only has a pumping receipt.",
+                seoService.absoluteUrl("/guilford-county-septic-pump-inspection/"), "index,follow", java.util.List.of()));
+        return "pages/guilford-county-septic-pump-inspection";
+    }
+
     @GetMapping("/randolph-county-septic-repair-permit/")
     public String randolphRepairGuide(Model model) {
         model.addAttribute("page", new PageMeta("Do You Need a Septic Repair Permit in Randolph County, NC?",

@@ -80,6 +80,9 @@
                     <li><a href="/randolph-county-move-house-after-septic-permit/">Changing your house location after septic approval</a></li>
                 </ul>
             @endif
+            @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
+                <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
+            @endif
             @if ("NC".equals(state.stateCode()) && "davidson-county".equals(countyPage.countySlug()))
                 <section id="find-the-installed-system">
                     <h2>Find the septic record for a Davidson County, NC home</h2>

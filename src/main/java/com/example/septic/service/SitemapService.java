@@ -179,6 +179,7 @@ public class SitemapService {
         List<SitemapEntry> entries = new ArrayList<>();
         entries.add(entry(seoService.absoluteUrl("/randolph-county-nc-septic-records-no-address/"), "2026-12-03"));
         entries.add(entry(seoService.absoluteUrl("/randolph-county-subdivide-land-existing-septic/"), "2026-12-08"));
+        entries.add(entry(seoService.absoluteUrl("/guilford-county-septic-pump-inspection/"), "2026-12-10"));
         entries.add(entry(seoService.absoluteUrl("/randolph-county-septic-repair-permit/"), "2026-12-08"));
         entries.add(entry(seoService.absoluteUrl("/buncombe-county-99999-septic-permit/"), "2026-12-07"));
         entries.add(entry(seoService.absoluteUrl("/randolph-county-replacement-mobile-home-septic/"), "2026-12-07"));
