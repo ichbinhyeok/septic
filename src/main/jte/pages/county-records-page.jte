@@ -83,6 +83,22 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "johnston-county".equals(countyPage.countySlug()))
+                <section id="match-the-dwelling">
+                    <h2>Does the Johnston County search result belong to your dwelling?</h2>
+                    <p>The county’s <a href="https://www.johnstonnc.gov/envhealth/eh_permit_by_address1.cfm">septic and well address search</a> ignores a letter attached to the house number. For example, searching for a fictional address of 123A Main Street can return a record indexed under 123 Main. Before handing that result to a buyer or contractor, check which dwelling the file describes.</p>
+                    <dl>
+                        <dt>The street matches, but an address letter is missing</dt>
+                        <dd>Keep the full address with the letter in your notes. Compare the parcel number, lot and house position on the permit drawing if available. If two dwellings share the parcel, the parcel number alone cannot settle which one the permit serves.</dd>
+                        <dt>You have a permit number and inspection status, but no layout</dt>
+                        <dd>Save the number and date. Ask Environmental Health for a copy of that septic permit and every drawing attached to it. Specify the full address and which dwelling you mean. If the result is a well record, ask for the separate wastewater file.</dd>
+                        <dt>The result says “On Hold”</dt>
+                        <dd>Call Environmental Health at <a href="tel:+19199895180">919-989-5180</a> with the permit number and ask which inspection is on hold and what the office needs next. The status label alone gives no reason for the hold.</dd>
+                    </dl>
+                    <p>For a copy request, email <a href="mailto:envhealth@johnstonnc.gov">envhealth@johnstonnc.gov</a>. For example: “I searched for [full address, including unit or lot letter]. Permit [number] came up under [returned address]. Does the file serve the dwelling on [parcel/lot]? Could you send its septic permit, layout and any later repair drawing?” <a href="https://www.johnstonnc.gov/septicpermitlookup">Johnston County permit status and copy instructions</a>.</p>
+                    <p>If the county sends a scan and you still cannot match it to the house, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/johnston-county/", "NC", "Johnston County")}" data-record-help-cta data-track-click="nav" data-track-source-context="johnston_dwelling_review" data-track-target-type="lead_form">ask SepticPath for a free file review</a>. Include the address letter and the detail that differs. If you also want someone to locate the system on site, mention that separately.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "union-county".equals(countyPage.countySlug()))
                 <section id="record-or-inspection">
                     <h2>Union County septic permit lookup: which service do you need?</h2>
