@@ -81,10 +81,8 @@ class GrowthAssetRoutesRegressionTest {
         String sitemap = page("/sitemap.xml") + page("/sitemap-county.xml");
         assertThat(sitemap).contains("/septic-records-checklist/indiana/</loc><lastmod>2026-11-18</lastmod>");
         assertThat(sitemap).containsPattern(java.util.regex.Pattern.quote("/septic-records-checklist/north-carolina/guilford-county/") + "</loc>\\s*<lastmod>2026-10-05</lastmod>");
-        for (String path : List.of("/septic-records-checklist/north-carolina/union-county/",
-                "/septic-records-checklist/michigan/livingston-county/")) {
-            assertThat(sitemap).containsPattern(java.util.regex.Pattern.quote(path) + "</loc>\\s*<lastmod>2026-11-18</lastmod>");
-        }
+        assertThat(sitemap).containsPattern("/septic-records-checklist/north-carolina/union-county/</loc>\\s*<lastmod>2026-12-11</lastmod>");
+        assertThat(sitemap).containsPattern("/septic-records-checklist/michigan/livingston-county/</loc>\\s*<lastmod>2026-11-18</lastmod>");
         for (String path : List.of("/septic-records-access-index/",
                 "/septic-records-checklist/virginia/prince-william-county/",
                 "/septic-records-checklist/wisconsin/dane-county/",
