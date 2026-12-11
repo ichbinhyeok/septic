@@ -83,6 +83,22 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "union-county".equals(countyPage.countySlug()))
+                <section id="record-or-inspection">
+                    <h2>Union County septic permit lookup: which service do you need?</h2>
+                    <p>If you want the drawing for a home near Monroe, start with the county’s <a href="https://lfportal.unioncountync.gov/Forms/WellSepticPermitRequest">existing septic and well records request</a>. If you plan to build a deck or pool on that property, an old drawing is useful for planning, but there is a second step. Union County Environmental Health requires an existing-system inspection before new construction on a lot served by septic.</p>
+                    <dl>
+                        <dt>I found the house in Evolve. Where is the septic sketch?</dt>
+                        <dd>Keep the building permit number, street address and parcel ID. Ask Environmental Health for the septic installation drawing and any later repair layout for that parcel. A building permit result can help identify the project. An empty search leaves the septic history open.</dd>
+                        <dt>I need a copy for my buyer or contractor.</dt>
+                        <dd>The county fee schedule lists $10 for permit record requests. Check which documents came back, including their dates and lot numbers. If a later repair is mentioned but the drawing is missing, reference that repair number when you ask for the remaining page.</dd>
+                        <dt>I have the drawing and a contractor ready to build.</dt>
+                        <dd>The county lists $125 for an existing-system compliance inspection. It includes decks, pools, garages and irrigation in its construction guidance. Ask Environmental Health how to request the visit and how to have underground utilities identified before staff arrive.</dd>
+                    </dl>
+                    <p>For example, a seller’s sketch may show the tank behind the house while your pool plan shows only the edge of the water. Give Environmental Health the parcel number, sketch date and proposed footprint. Ask which plan details staff need before the visit. If the records form will not open, call <a href="tel:+17042833553">704-283-3553</a>. Confirm the current charge for the service you need. <a href="https://www.unioncountync.gov/government/departments-a-e/environmental-health/environmental-health-fees">County fee schedule</a> · <a href="https://www.unioncountync.gov/government/departments-a-e/environmental-health/septic-systems">Existing-system inspection instructions</a>.</p>
+                    <p>Have a permit but cannot match its sketch to the project area? <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/union-county/", "NC", "Union County")}" data-record-help-cta data-track-click="nav" data-track-source-context="union_nc_project_review" data-track-target-type="lead_form">Ask SepticPath to review the file for free</a>. Include the parcel and planned work. If you also want help locating the system on site, say so in your request.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "davidson-county".equals(countyPage.countySlug()))
                 <section id="find-the-installed-system">
                     <h2>Find the septic record for a Davidson County, NC home</h2>
