@@ -142,6 +142,7 @@ public class SitemapService {
             Map.entry("/septic-records-checklist/north-carolina/pitt-county/", "2026-11-19"),
             Map.entry("/septic-records-checklist/north-carolina/davidson-county/", "2026-12-09"),
             Map.entry("/septic-records-checklist/north-carolina/harnett-county/", "2026-12-05"),
+            Map.entry("/septic-records-checklist/north-carolina/johnston-county/", "2026-12-12"),
             Map.entry("/septic-records-checklist/north-carolina/union-county/", "2026-12-11"),
             Map.entry("/septic-records-checklist/tennessee/wilson-county/", "2026-09-22"),
             Map.entry("/septic-records-checklist/tennessee/blount-county/", "2026-10-05")
