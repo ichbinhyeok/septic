@@ -128,7 +128,7 @@ public final class CountyAcquisitionProfileCatalog {
                     "No copy fee is published.",
                     "The county form states a 3-day turnaround.",
                     "Review the official PDF, add any missing signature/details, attach it, and send the email.",
-                    "eh.admin@alamance-nc.com",
+                    "eh.admin@alamancecountync.gov",
                     "336-570-6367",
                     "Environmental Health information request — {{address}}",
                     "The prepared summary mirrors the official form so the PDF can be completed without re-researching the property.",
