@@ -2511,7 +2511,7 @@ class SepticApplicationTests {
 				.andExpect(content().string(org.hamcrest.Matchers.containsString("Timing")))
 				.andExpect(content().string(org.hamcrest.Matchers.containsString("You still do")))
 				.andExpect(content().string(org.hamcrest.Matchers.containsString("The county form states a 3-day turnaround")))
-				.andExpect(content().string(org.hamcrest.Matchers.containsString("eh.admin@alamance-nc.com")));
+				.andExpect(content().string(org.hamcrest.Matchers.containsString("eh.admin@alamancecountync.gov")));
 
 		mockMvc.perform(get("/septic-records-checklist/texas/denton-county/"))
 				.andExpect(status().isOk())

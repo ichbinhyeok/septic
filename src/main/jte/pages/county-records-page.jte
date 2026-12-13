@@ -83,6 +83,21 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "alamance-county".equals(countyPage.countySlug()))
+                <section id="before-an-addition">
+                    <h2>Planning an addition on septic in Alamance County?</h2>
+                    <p>Before you take a drawing to Building Inspections, count the bedrooms the home will have after the work. That answer changes which application Alamance County tells you to use.</p>
+                    <dl>
+                        <dt>You need the old layout to draw your plans</dt>
+                        <dd>Use the Environmental Health information request on the <a href="https://www.alamancecountync.gov/online_services/connect/public_records_request.php">county records page</a>. Ask for the septic permit and its drawing. Compare the proposed footprint with the house, tank and drainfield shown on the map. Mark any missing dimensions as unknown.</dd>
+                        <dt>You plan an addition with the same bedroom count</dt>
+                        <dd>Ask Environmental Health whether your project needs an Existing Wastewater System Authorization. For that review, identify the property corners and stake the proposed footprint. A county specialist checks the existing tank and drainfield on site. If approved, take the authorization to Building Inspections.</dd>
+                        <dt>The addition increases the bedroom count</dt>
+                        <dd>Alamance directs you to the soil evaluation and upgrade application. For example, an owner adding a fourth bedroom to a three-bedroom home should tell Environmental Health both counts before applying. See the <a href="https://www.alamancecountync.gov/health_human_services/environmental_health/programs/on_site_wastewater/applying_for_existing_wastewater_authorization.php">county instructions for additions and replacements</a>.</dd>
+                    </dl>
+                    <p>Can you match the permit sketch to the proposed addition? If a measurement or label is unclear, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/alamance-county/", "NC", "Alamance County")}" data-record-help-cta data-track-click="nav" data-track-source-context="alamance_addition_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. Include the parcel, your planned bedroom count and the part of the sketch you cannot place. If you want the system located on site, say which components you need identified.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "johnston-county".equals(countyPage.countySlug()))
                 <section id="match-the-dwelling">
                     <h2>Does the Johnston County search result belong to your dwelling?</h2>
