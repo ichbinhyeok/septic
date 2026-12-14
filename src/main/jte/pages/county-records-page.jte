@@ -83,6 +83,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "cumberland-county".equals(countyPage.countySlug()))
+                <section id="layout-or-redraw">
+                    <h2>Do you need a copy of the septic layout or a new plot plan?</h2>
+                    <p>If Citizen Connect shows a permit for your Fayetteville-area property but you cannot see where the drainfield runs, start with the drawing on file. Cumberland County also offers two ways to have a plot plan redrawn.</p>
+                    <table>
+                        <caption>Cumberland County options for an existing septic layout</caption>
+                        <thead><tr><th scope="col">What you need</th><th scope="col">Where to start</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A copy of the original sketch</th><td>Use the county’s <a href="https://cumberlandcountync.nextrequest.com/">public records portal</a>. Give the property address and parcel number. Ask for the septic layout and any later repair sketch. Include the permit number if you found one.</td></tr>
+                            <tr><th scope="row">A redrawn plan using the file</th><td>Call Water and Sewage at <a href="tel:+19104333667">910-433-3667</a> and ask whether the file has enough detail for an office redraw. The county lists $25 for a redraw without a visit.</td></tr>
+                            <tr><th scope="row">A redrawn plan that needs a visit</th><td>The county lists $125 for a redraw with a visit. Describe which feature you need located and ask what the visit includes before requesting it.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>For example, if the tank appears on the sketch but the drainfield is absent, ask whether the original file has another sheet. The <a href="https://www.cumberlandcountync.gov/departments/public-health-group/public-health/environmental/water-sewage">Water and Sewage fee schedule</a> prices the two redraw services separately. Confirm any charge for copying an existing record with the records office.</p>
+                    <p>If you have the drawing and cannot tell which part it shows, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/cumberland-county/", "NC", "Cumberland County")}" data-record-help-cta data-track-click="nav" data-track-source-context="cumberland_layout_review" data-track-target-type="lead_form">ask for a free SepticPath drawing review</a>. Tell us which feature you need to identify. If you want its location confirmed on site, mention that separately.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "alamance-county".equals(countyPage.countySlug()))
                 <section id="before-an-addition">
                     <h2>Planning an addition on septic in Alamance County?</h2>
