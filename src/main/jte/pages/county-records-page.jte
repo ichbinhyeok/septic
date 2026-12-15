@@ -83,6 +83,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "onslow-county".equals(countyPage.countySlug()))
+                <section id="paper-permit">
+                    <h2>What if your Onslow County address does not turn up a septic drawing?</h2>
+                    <p>If Citizen Access has no drawing for your address, give Environmental Health another way to find the paper file. Onslow files paper records under an owner, facility, subdivision or mobile home park name. Choose the clues that fit your property.</p>
+                    <table>
+                        <caption>What to include in an Onslow paper permit request</caption>
+                        <thead><tr><th scope="col">Property clue</th><th scope="col">What to send</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A house has changed hands</th><td>Start with the current address. Add the previous owner’s name as it appears on your deed, if known. Label it as a prior owner so staff can try that name in the paper index.</td></tr>
+                            <tr><th scope="row">The deed describes a subdivision lot</th><td>Copy the subdivision name, section, block and lot exactly as recorded. Two sections can use the same lot number. Leave a missing section or block blank.</td></tr>
+                            <tr><th scope="row">The home is in a mobile home park</th><td>Give the park name and address, then identify the home’s lot or space separately. If the response shows the whole park, ask which drawing or permit identifies the system serving that space.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Onslow’s <a href="https://www.onslowcountync.gov/756/Records">Environmental Health records instructions</a> list written requests by email or through the <a href="https://onslowcountync.nextrequest.com/">county request portal</a>. You can write, “Please search for the septic operation permit and any attached layout for [address]. The property was recorded as [subdivision or park, section, block, lot]. A previous owner was [name, if known].”</p>
+                    <p>When a scan arrives, compare the lot description and building outline with your property before relying on the drawing. If the file names the park or subdivision but leaves the served home unclear, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/onslow-county/", "NC", "Onslow County")}" data-record-help-cta data-track-click="nav" data-track-source-context="onslow_paper_review" data-track-target-type="lead_form">ask SepticPath to review the drawing for free</a>. If you need someone to identify the tank or drainfield on site, specify which feature needs locating.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "cumberland-county".equals(countyPage.countySlug()))
                 <section id="layout-or-redraw">
                     <h2>Do you need a copy of the septic layout or a new plot plan?</h2>
