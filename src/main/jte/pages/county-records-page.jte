@@ -83,6 +83,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "forsyth-county".equals(countyPage.countySlug()))
+                <section id="deck-site-plan">
+                    <h2>Can you use your old septic drawing to plan a deck in Forsyth County?</h2>
+                    <p>Use the drawing as a starting point. For a deck on property served by septic, Forsyth County requires a Health Department Release before the building permit. The septic file describes the system when it was permitted. Your release site plan needs to show where the deck will go now.</p>
+                    <table>
+                        <caption>Preparing a deck site plan for a Winston-Salem area property</caption>
+                        <thead><tr><th scope="col">What you have</th><th scope="col">What to put on the plan</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A septic permit and soil evaluation sheet</th><td>Identify the house, tank, drainfield and reserved repair area wherever the file shows them. Keep approximate locations labeled as approximate. If the repair area is missing, flag it for Environmental Health.</td></tr>
+                            <tr><th scope="row">A sketch of the proposed deck</th><td>Show its footprint against the existing house, driveway and property boundaries. The county’s example shows structure dimensions and distances to boundaries. Use your own measurements.</td></tr>
+                            <tr><th scope="row">A drawing that no longer matches the yard</th><td>Mark what changed and call Environmental Health at <a href="tel:+13367033225">336-703-3225</a> before relying on the old dimensions. The release application also asks for the NC 811 ticket number and marking visit date before the county investigation.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Use the example site plan in the <a href="https://www.co.forsyth.nc.us/publichealth/assets/documents/septic_release.pdf">county release application</a>. If someone else will sign for the owner, the <a href="https://co.forsyth.nc.us/publichealth/environmentalhealth/septic_additions.aspx">county additions page</a> links the owner’s agent authorization form.</p>
+                    <p>If you cannot tell which outline is the drainfield or the repair area, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/forsyth-county/", "NC", "Forsyth County")}" data-record-help-cta data-track-click="nav" data-track-source-context="forsyth_deck_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. Mention the planned deck and which label is unclear. If you need a component located on site, say which one.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "onslow-county".equals(countyPage.countySlug()))
                 <section id="paper-permit">
                     <h2>What if your Onslow County address does not turn up a septic drawing?</h2>
