@@ -138,7 +138,7 @@ public class SitemapService {
             Map.entry("/septic-records-checklist/arizona/maricopa-county/", "2026-11-18"),
             Map.entry("/septic-records-checklist/north-carolina/cumberland-county/", "2026-12-14"),
             Map.entry("/septic-records-checklist/north-carolina/alamance-county/", "2026-12-13"),
-            Map.entry("/septic-records-checklist/north-carolina/forsyth-county/", "2026-09-22"),
+            Map.entry("/septic-records-checklist/north-carolina/forsyth-county/", "2026-12-16"),
             Map.entry("/septic-records-checklist/north-carolina/pender-county/", "2026-11-05"),
             Map.entry("/septic-records-checklist/north-carolina/pitt-county/", "2026-11-19"),
             Map.entry("/septic-records-checklist/north-carolina/davidson-county/", "2026-12-09"),
