@@ -188,6 +188,7 @@
                         <p data-county-route-status aria-live="polite">Choose a county to open its local permit-record workflow.</p>
                     </form>
                     @if ("NC".equals(state.stateCode()))
+                        <p>Does a Wake County home on sewer still have an old septic tank? <a href="/septic-records-checklist/north-carolina/wake-county/#sewer-and-old-tank">Check the connection and abandonment records before planning work</a>.</p>
                         <p>Moving a manufactured home onto a Lincoln County lot? <a href="/septic-records-checklist/north-carolina/lincoln-county/#manufactured-home">Check which septic paperwork goes with the destination lot</a>.</p>
                         <p>Planning a deck on septic in Forsyth County? <a href="/septic-records-checklist/north-carolina/forsyth-county/#deck-site-plan">See what to carry from the old septic file into the county release site plan</a>.</p>
                     @endif

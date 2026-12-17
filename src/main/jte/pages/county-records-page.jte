@@ -83,6 +83,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "wake-county".equals(countyPage.countySlug()))
+                <section id="sewer-and-old-tank">
+                    <h2>The house now uses sewer. What happened to the old septic tank?</h2>
+                    <p>A Wake County septic drawing can still appear in iMAPS after a home connects to sewer. Before planning work near the old tank, look for two dates: when the home connected to sewer and when the tank was removed or closed in place. Different records answer those questions.</p>
+                    <table>
+                        <caption>What to request for a Wake County home that switched to sewer</caption>
+                        <thead><tr><th scope="col">If you have this document</th><th scope="col">What to check next</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Original septic permit and sketch</th><td>Keep the parcel number and permit date. Ask Wake County for any later abandonment permit for that parcel and any documents recording the work.</td></tr>
+                            <tr><th scope="row">Raleigh Water connection paperwork</th><td>Check whether the file contains an application or a completed connection. Raleigh Water asks for the applicable Wake County abandonment permit at the connection request stage. Use that permit number to follow up with the county.</td></tr>
+                            <tr><th scope="row">An issued abandonment permit</th><td>Wake’s procedure puts the permit before pumping and tank closure. Ask the owner or contractor for the dated work record showing which tanks were removed, filled or crushed in place. A pumping receipt alone leaves that question open.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>For properties served by Raleigh Water, see the <a href="https://raleighnc.gov/water-and-sewer/services/water-and-sewer-projects-acceptance-and-inspection-requirements/water-and">city’s connection instructions</a>. The <a href="https://s3.us-west-2.amazonaws.com/wakegov.com.if-us-west-2/prod/documents/2020-11/Wake%20County%20Wastewater%20System%20Abandonment%20Procedure.pdf">Wake County abandonment procedure</a> explains why a closed tank can remain underground.</p>
+                    <p>If the records disagree about which tank the work covered, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/wake-county/", "NC", "Wake County")}" data-record-help-cta data-track-click="nav" data-track-source-context="wake_abandonment_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. Include the parcel and the dates on the documents. If you need the old tank located on site before construction, say where you plan to work.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "lincoln-county".equals(countyPage.countySlug()))
                 <section id="manufactured-home">
                     <h2>Which septic paperwork goes with a Lincoln County manufactured home application?</h2>
