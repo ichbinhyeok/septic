@@ -83,6 +83,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "lincoln-county".equals(countyPage.countySlug()))
+                <section id="manufactured-home">
+                    <h2>Which septic paperwork goes with a Lincoln County manufactured home application?</h2>
+                    <p>If a seller gives you a septic permit for the home that used to stand on the lot, keep it with the site drawing. Before scheduling delivery, ask Environmental Health which authorization applies to the home you plan to place there. Lincoln County’s manufactured home packet lists two documents to pick up first: a pre-permit letter and a property map from Planning &amp; Inspections.</p>
+                    <table>
+                        <caption>Documents to gather for the proposed home</caption>
+                        <thead><tr><th scope="col">Your situation</th><th scope="col">Next step</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">The lot uses septic</th><td>Take the letter and property map to Environmental Health. Bring any existing permit and layout so staff can compare the proposed placement with the old system. The packet calls for construction authorization for the applicable well or septic work.</td></tr>
+                            <tr><th scope="row">The home will use public utilities</th><td>Ask the city or county public works office about the applicable taps. The packet asks for the payment receipt. If the home will use public water and private septic, identify both when you ask which documents to submit.</td></tr>
+                            <tr><th scope="row">You are moving a used manufactured home</th><td>Also obtain the moving permit from the tax office in the county the home is leaving. Keep it with the paperwork for the destination lot.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>If the lot is in Lincolnton or its extraterritorial jurisdiction, the packet also calls for prior City Zoning approval. Check the remaining application items in the <a href="https://www.lincolncountync.gov/DocumentCenter/View/22731/Manufactured-Home-Packet_8-23-2024">county manufactured home permit packet</a>.</p>
+                    <p>If you have only a permit number, <a href="https://lincolncountync.nextrequest.com/">request the existing permit and layout</a> using the destination address or parcel number. If you have the drawing but cannot tell which home it serves, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/lincoln-county/", "NC", "Lincoln County")}" data-record-help-cta data-track-click="nav" data-track-source-context="lincoln_home_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. If you need the tank or drainfield located on site, say which feature you want confirmed.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "forsyth-county".equals(countyPage.countySlug()))
                 <section id="deck-site-plan">
                     <h2>Can you use your old septic drawing to plan a deck in Forsyth County?</h2>
