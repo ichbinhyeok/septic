@@ -98,6 +98,7 @@ public class SitemapService {
             Map.entry("/no-septic-records-found/", "2026-10-11"),
             Map.entry("/how-to-read-septic-as-built/", "2026-11-19"),
             Map.entry("/septic-records-checklist/wisconsin/dane-county/", "2026-11-19"),
+            Map.entry("/septic-records-checklist/north-carolina/randolph-county/", "2026-12-19"),
             Map.entry("/septic-records-checklist/north-carolina/wake-county/", "2026-12-18"),
             Map.entry("/septic-records-checklist/north-carolina/lincoln-county/", "2026-12-17"),
             Map.entry("/septic-bedroom-permit-checker/", "2026-10-11"),

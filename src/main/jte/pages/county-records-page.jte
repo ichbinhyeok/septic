@@ -73,6 +73,20 @@
                 </ul>
             @endif
             @if ("NC".equals(state.stateCode()) && "randolph-county".equals(countyPage.countySlug()))
+                <section id="garage-site-plan">
+                    <h2>Can you use an old septic sketch to place a garage?</h2>
+                    <p>For a garage on a Randolph County lot served by septic, start with two drawings: the latest septic layout you can find and a site plan showing the proposed garage. The county uses the plan and the markings on the property to evaluate the addition. A sketch showing the tank alone leaves the drainfield location unresolved.</p>
+                    <table>
+                        <caption>Preparing the site for Randolph County’s existing-system review</caption>
+                        <thead><tr><th scope="col">Check</th><th scope="col">What to do before submitting</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Where the garage will sit</th><td>Draw its footprint and dimensions. Use two property lines or fixed landmarks to show where the structures sit. For example, a garage’s width and length tell the reviewer its size, but distances from the road and a side boundary tell them where it belongs.</td></tr>
+                            <tr><th scope="row">What the septic file actually shows</th><td>Locate the house and septic system on the site plan. Show the well and driveway where applicable. If the old sketch shows only the tank, ask Environmental Health for the installation or repair drawing that identifies the field before choosing the garage location.</td></tr>
+                            <tr><th scope="row">Whether the yard matches the plan</th><td>Mark the property lines so the corners are visible from one to the next. Stake and flag the proposed garage to match the submitted footprint. The county worksheet says it schedules the evaluation once the application and plan are in and the proposed items are marked.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Use the site preparation worksheet on page 3 of the <a href="https://www.randolphcountync.gov/DocumentCenter/View/4012/EH---Existing-System-Authorization-Application-PDF">Randolph County existing-system application</a>. If you cannot match a feature on the septic drawing to your lot, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/randolph-county/", "NC", "Randolph County")}" data-record-help-cta data-track-click="nav" data-track-source-context="randolph_garage_review" data-track-target-type="lead_form">ask for a free SepticPath drawing review</a>. Tell us which part of the footprint concerns you and whether you need the tank or drainfield located on site.</p>
+                </section>
                 <ul>
                     <li><a href="/randolph-county-subdivide-land-existing-septic/">Splitting a parcel with an existing septic system</a></li>
                     <li><a href="/randolph-county-septic-repair-permit/">Does your septic repair quote require a permit?</a></li>
