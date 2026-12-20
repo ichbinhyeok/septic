@@ -123,8 +123,8 @@ class GrowthIntentJourneyTest {
         assertThat(counties).contains("<loc>https://septicpath.com/septic-records-checklist/colorado/el-paso-county/</loc><lastmod>2026-11-19</lastmod>");
         assertThat(counties).contains("<loc>https://septicpath.com/septic-records-checklist/north-carolina/onslow-county/</loc><lastmod>2026-12-15</lastmod>");
         assertThat(counties).contains("<loc>https://septicpath.com/septic-records-checklist/north-carolina/johnston-county/</loc><lastmod>2026-12-12</lastmod>");
-        for (String county : List.of("north-carolina/pender-county",
-                "texas/travis-county", "texas/williamson-county")) {
+        assertThat(counties).contains("<loc>https://septicpath.com/septic-records-checklist/north-carolina/pender-county/</loc><lastmod>2026-12-20</lastmod>");
+        for (String county : List.of("texas/travis-county", "texas/williamson-county")) {
             assertThat(counties).contains("<loc>https://septicpath.com/septic-records-checklist/" + county
                     + "/</loc><lastmod>2026-11-05</lastmod>");
         }

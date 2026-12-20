@@ -97,6 +97,23 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "pender-county".equals(countyPage.countySlug()))
+                <section id="installed-system">
+                    <h2>Does the Pender County file show a proposed system or the one that was installed?</h2>
+                    <p>If you are buying a house in Hampstead or Burgaw and receive a septic permit, read the document title before relying on its drawing. Pender County’s new-structure application separates site approval, permission to install and final inspection. Use the title to decide which record to request next.</p>
+                    <table>
+                        <caption>What to ask for after the county returns a septic file</caption>
+                        <thead><tr><th scope="col">Document in hand</th><th scope="col">Next question</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Improvement Permit</th><td>This addresses site and soil suitability. Ask whether the county also has a Construction Authorization and a later final inspection for the same parcel.</td></tr>
+                            <tr><th scope="row">Construction Authorization with a layout</th><td>This identifies what the installer was authorized to build. Ask for the final wastewater inspection result and any drawing of the installed system. Include the authorization number so staff can match the records.</td></tr>
+                            <tr><th scope="row">Final inspection or approval</th><td>Check the parcel, dwelling and inspection date. If the file covers a well as well as septic, confirm which system the approval covers. Ask about later repairs if the drawing leaves the present tank or drainfield location unclear.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>On the <a href="https://www.pendercountync.gov/DocumentCenter/View/164/Septic-Permit-Information-Request-PDF">county records request</a>, enter the parcel PIN, address or subdivision and lot. Leave the permit type and expiration fields in the office section for staff. The <a href="https://pendercountync.gov/DocumentCenter/View/2735/New-Structure-Application-for-Environmental-Health-Permits">county application instructions</a> explain where the final inspection fits.</p>
+                    <p>If you have two drawings and cannot tell which one documents the installation, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/pender-county/", "NC", "Pender County")}" data-record-help-cta data-track-click="nav" data-track-source-context="pender_installation_review" data-track-target-type="lead_form">request a free SepticPath file review</a>. Include the document titles and dates. If you need the location confirmed on site, identify the component you need found.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "wake-county".equals(countyPage.countySlug()))
                 <section id="sewer-and-old-tank">
                     <h2>The house now uses sewer. What happened to the old septic tank?</h2>
