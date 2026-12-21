@@ -188,6 +188,7 @@
                         <p data-county-route-status aria-live="polite">Choose a county to open its local permit-record workflow.</p>
                     </form>
                     @if ("NC".equals(state.stateCode()))
+                        <p>Searching for septic records for a Craven County home built before 2003? <a href="/septic-records-checklist/north-carolina/craven-county/#older-home">Use the permit date to decide whether to request an older drawing</a>.</p>
                         <p>Did Pender County return a septic drawing for a home you plan to buy? <a href="/septic-records-checklist/north-carolina/pender-county/#installed-system">Check whether it shows the proposed installation or the final inspection</a>.</p>
                         <p>Does a Wake County home on sewer still have an old septic tank? <a href="/septic-records-checklist/north-carolina/wake-county/#sewer-and-old-tank">Check the connection and abandonment records before planning work</a>.</p>
                         <p>Moving a manufactured home onto a Lincoln County lot? <a href="/septic-records-checklist/north-carolina/lincoln-county/#manufactured-home">Check which septic paperwork goes with the destination lot</a>.</p>

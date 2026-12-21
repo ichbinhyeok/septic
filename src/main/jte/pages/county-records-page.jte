@@ -97,6 +97,22 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "craven-county".equals(countyPage.countySlug()))
+                <section id="older-home">
+                    <h2>What if your Craven County home predates the online septic records?</h2>
+                    <p>Craven’s <a href="https://www.cravencountync.gov/m/faq?cat=39">Environmental Health FAQ</a> describes online coverage by the year the permit was issued. A house built in 1995 could still have a later permit in iMaps. Start with the parcel and read the date and title of each result.</p>
+                    <table>
+                        <caption>Choosing the next request for an older home near New Bern</caption>
+                        <thead><tr><th scope="col">What you find</th><th scope="col">What to ask for</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A newer permit for an older house</th><td>Open the Operation Permit if one is listed. Compare its address, parcel and description with the home. If the drawing covers a repair, ask for the original layout as well so you can see which parts changed.</td></tr>
+                            <tr><th scope="row">The parcel appears but there is no permit</th><td>The county describes iMaps coverage from 2003 onward. Use its <a href="https://www.cravencountync.gov/FormCenter/FLI-26/Request-For-Document-Septic-Wells-137">septic and well document request</a>. Include the parcel ID, owner, address, year built if known, and subdivision and lot. Request the original septic permit, drawing and any later repair records.</td></tr>
+                            <tr><th scope="row">You are unsure whether the house uses sewer</th><td>The county’s <a href="https://cravencountync.gov/DocumentCenter/View/985/Request-for-Document-Form-PDF">request instructions</a> direct you to check with the sewer department first. Ask about service to the specific address. An empty septic search leaves that question open.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>For example, a 2012 drawing of replacement trenches on a 1995 house may tell you where the repaired field lies while leaving the original tank unmarked. If that is the part you need, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/craven-county/", "NC", "Craven County")}" data-record-help-cta data-track-click="nav" data-track-source-context="craven_older_home_review" data-track-target-type="lead_form">ask for a free SepticPath drawing review</a>. Mention the permit year and the missing feature. If you want its location confirmed on site, include that in your request.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "pender-county".equals(countyPage.countySlug()))
                 <section id="installed-system">
                     <h2>Does the Pender County file show a proposed system or the one that was installed?</h2>
