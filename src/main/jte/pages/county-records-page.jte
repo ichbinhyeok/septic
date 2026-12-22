@@ -97,6 +97,22 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "brunswick-county".equals(countyPage.countySlug()))
+                <section id="nearby-permit">
+                    <h2>Does the permit on the Brunswick County map belong to your lot?</h2>
+                    <p>Brunswick County’s spatial search returns active permits within a radius around the parcel you select. That circle can include several lots. Before sending a permit to a buyer or contractor, match the result to your parcel and check what work the permit covers.</p>
+                    <table>
+                        <caption>What to do with a Brunswick County permit search result</caption>
+                        <thead><tr><th scope="col">What the search shows</th><th scope="col">What to check next</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A permit on the same road</th><td>Get the parcel number for your lot from the <a href="https://www.brunswickcountync.gov/1104/Search-Property-Tax-Records">county property record</a>. Compare it with the permit details. If the result gives only a nearby address, keep the permit number as a question for the county.</td></tr>
+                            <tr><th scope="row">A matching parcel with a building permit</th><td>Read the permit type. A building project can help identify the property and year. For tank or drainfield placement, ask Environmental Health for the septic operation permit, attached layout and later repair drawings for that parcel.</td></tr>
+                            <tr><th scope="row">No active permit near an older home</th><td>The <a href="https://www.brunswickcountync.gov/195/Permit-Reports">county permit reports</a> distinguish active permits from archived reporting data. An empty radius search leaves the historical file unresolved. Give the <a href="https://www.brunswickcountync.gov/288/Water-Protection-Program">Water Protection Program</a> the parcel number and ask for existing records.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>If a returned drawing shows two houses or a different lot number, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/brunswick-county/", "NC", "Brunswick County")}" data-record-help-cta data-track-click="nav" data-track-source-context="brunswick_parcel_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. Include the parcel number and point out the mismatch. If you need the system located on site, specify whether you need the tank, drainfield or both.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "craven-county".equals(countyPage.countySlug()))
                 <section id="older-home">
                     <h2>What if your Craven County home predates the online septic records?</h2>
