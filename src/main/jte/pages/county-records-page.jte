@@ -320,6 +320,21 @@
                             <p>The county says many 1979–1983 records are missing. If you get an empty result, note the database and search terms you tried before requesting a file check. <a href="https://www.hendersoncountync.gov/health/page/search-septic-well-permits">Open the county’s two permit searches</a>.</p>
                             <a href="${RecordHelpEntry.of("missing").link("/septic-records-checklist/north-carolina/henderson-county/", "NC", "Henderson County")}" data-record-help-cta data-track-click="nav" data-track-source-context="henderson_archive_gap" data-track-target-type="lead_form">Get help with my missing permit →</a>
                         </section>
+                        <section id="developer-name">
+                            <h2>What if a developer owned the lot when the septic permit was issued?</h2>
+                            <p>For an older Henderson County subdivision, the name on the original application may belong to the developer. Use the deed history in GIS to find a name to try, then use the subdivision and lot to narrow the result. One developer may have filed permits for several homes on the same road.</p>
+                            <table>
+                                <caption>Turning a subdivision deed into a legacy permit search</caption>
+                                <thead><tr><th scope="col">Clue in the property file</th><th scope="col">How to use it</th></tr></thead>
+                                <tbody>
+                                    <tr><th scope="row">An individual owned the parcel</th><td>In the legacy Owner Name field, enter the surname, a comma and the first name without a space. Add the road name in Directions if several results share that owner.</td></tr>
+                                    <tr><th scope="row">The deed names a company</th><td>The legacy archive instructs users to put periods between words in a business name. For a fictional developer called Cedar Ridge Homes, try <strong>cedar.ridge.homes</strong>.</td></tr>
+                                    <tr><th scope="row">The developer appears on several lots</th><td>In Directions, enter the subdivision name followed by the lot number. Open the attached scan and compare the lot, section if shown, and drawing with your deed. A shared road and developer name alone leave the lot unresolved.</td></tr>
+                                </tbody>
+                            </table>
+                            <p>Use the search fields in the <a href="https://ehlegacypermits.hendersoncountync.gov/">county legacy archive</a>. The <a href="https://www.hendersoncountync.gov/DocumentCenter/View/380/Permit-Search-Tips">county search guide</a> also explains how to find deed history and check for later repairs.</p>
+                            <p>If two scans look plausible, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/henderson-county/", "NC", "Henderson County")}" data-record-help-cta data-track-click="nav" data-track-source-context="henderson_developer_review" data-track-target-type="lead_form">request a free SepticPath drawing review</a>. Include the lot number and the detail that differs. If you need a component located on site, specify which one.</p>
+                        </section>
                     @endif
             @if (thurstonDrawingSearch)
                 <p class="county-record-start__identifiers"><strong>Find the filed septic drawing</strong>Use your street address to get the 11-digit tax parcel number. If you already have it, start with the permit search.</p>
