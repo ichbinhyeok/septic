@@ -141,6 +141,7 @@ public class SitemapService {
             Map.entry("/septic-records-checklist/north-carolina/cumberland-county/", "2026-12-14"),
             Map.entry("/septic-records-checklist/north-carolina/alamance-county/", "2026-12-13"),
             Map.entry("/septic-records-checklist/north-carolina/forsyth-county/", "2026-12-16"),
+            Map.entry("/septic-records-checklist/north-carolina/carteret-county/", "2026-12-24"),
             Map.entry("/septic-records-checklist/north-carolina/brunswick-county/", "2026-12-22"),
             Map.entry("/septic-records-checklist/north-carolina/craven-county/", "2026-12-21"),
             Map.entry("/septic-records-checklist/north-carolina/pender-county/", "2026-12-20"),
