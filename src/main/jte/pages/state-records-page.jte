@@ -188,6 +188,7 @@
                         <p data-county-route-status aria-live="polite">Choose a county to open its local permit-record workflow.</p>
                     </form>
                     @if ("NC".equals(state.stateCode()))
+                        <p>Does a Carteret County listing show more bedrooms than the septic permit? <a href="/septic-records-checklist/north-carolina/carteret-county/#bedroom-count">Check which approval to request for the extra bedroom</a>.</p>
                         <p>Found a Brunswick County permit near your house? <a href="/septic-records-checklist/north-carolina/brunswick-county/#nearby-permit">Check whether it covers your parcel and your septic system</a>.</p>
                         <p>Searching for septic records for a Craven County home built before 2003? <a href="/septic-records-checklist/north-carolina/craven-county/#older-home">Use the permit date to decide whether to request an older drawing</a>.</p>
                         <p>Did Pender County return a septic drawing for a home you plan to buy? <a href="/septic-records-checklist/north-carolina/pender-county/#installed-system">Check whether it shows the proposed installation or the final inspection</a>.</p>

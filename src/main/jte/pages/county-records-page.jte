@@ -97,6 +97,22 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
+            @if ("NC".equals(state.stateCode()) && "carteret-county".equals(countyPage.countySlug()))
+                <section id="bedroom-count">
+                    <h2>Which bedroom count does the Carteret County septic permit support?</h2>
+                    <p>If a listing advertises four bedrooms and the septic permit shows three, ask for any later county approval for the same house. Carteret County identifies the actual permit as the record that establishes the bedroom count. Use the listing discrepancy to decide what to request.</p>
+                    <table>
+                        <caption>How to follow up on a Carteret County bedroom discrepancy</caption>
+                        <thead><tr><th scope="col">What you have</th><th scope="col">What to request</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">A listing or tax card only</th><td>Copy the 15-digit parcel ID from the tax bill or GIS. Enter it on the county request sheet with the legal description, subdivision and lot if available. Ask for the septic permit showing the approved bedroom count.</td></tr>
+                            <tr><th scope="row">A permit with fewer bedrooms than the listing</th><td>Keep its date and permit number. Ask Environmental Health for any subsequent permit documenting a change in capacity. If the seller supplies a repair drawing, check what work it approved before relying on it for the extra bedroom.</td></tr>
+                            <tr><th scope="row">An older house with no permit match</th><td>The county sheet says its files exclude records before 1980. If the system was repaired later, give the repair year and any known original owner, builder or installer. Until a matching permit is found, record the approved count as unknown.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>Use the <a href="https://www.carteretcountync.gov/DocumentCenter/View/79/Septic-Information-Request-Sheet">county septic information request sheet</a> to send those details. If the returned pages show different bedroom counts, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/carteret-county/", "NC", "Carteret County")}" data-record-help-cta data-track-click="nav" data-track-source-context="carteret_bedroom_review" data-track-target-type="lead_form">request a free SepticPath file review</a>. Include the document dates and the count on each. If you also need a tank or drainfield located on site, mention the component you need found.</p>
+                </section>
+            @endif
             @if ("NC".equals(state.stateCode()) && "brunswick-county".equals(countyPage.countySlug()))
                 <section id="nearby-permit">
                     <h2>Does the permit on the Brunswick County map belong to your lot?</h2>
