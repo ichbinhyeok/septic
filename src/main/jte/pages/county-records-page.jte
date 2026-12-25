@@ -97,23 +97,6 @@
             @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
                 <p>Does your permit show a pump? <a href="/guilford-county-septic-pump-inspection/">Check which inspection interval applies and what to ask for if you only have a pumping receipt</a>.</p>
             @endif
-            @if ("NC".equals(state.stateCode()) && "pitt-county".equals(countyPage.countySlug()))
-                <section id="parcel-or-site-plan">
-                    <h2>Does this Pitt County septic drawing belong to my lot?</h2>
-                    <p>Start with the parcel in <a href="https://www.pittcountync.gov/1210/Real-Estate-Records">Pitt County’s Online Parcel Information System (OPIS)</a>. Search by address, owner or parcel number. Follow the deed or plat reference and write down the subdivision, lot and book/page when available. Compare those details with the heading and sketch on the septic file.</p>
-                    <table>
-                        <caption>What to request after a Pitt County parcel search</caption>
-                        <thead><tr><th scope="col">What you found</th><th scope="col">Your next step</th></tr></thead>
-                        <tbody>
-                            <tr><th scope="row">An OPIS map or recorded plat with lot lines only</th><td>Give <a href="https://www.pittcountync.gov/378/On-Site-Wastewater-Septic-Systems">Pitt County Environmental Health</a> the parcel number and legal lot. Ask for the septic permit and any approved drawing showing the initial drainfield and designated repair area. A blank space on a plat does not establish that it is available for a shed.</td></tr>
-                            <tr><th scope="row">A septic drawing with the right street but a different lot number</th><td>Send the permit number, the lot recorded on the drawing and the deed or plat reference for your lot. Ask which parcel the file serves and whether a later split or renumbering explains the difference. Keep the location unresolved until you can link the lots.</td></tr>
-                            <tr><th scope="row">The lot matches, but the sketch says “proposed”</th><td>Ask for the final installation record and any later repair drawing for that lot. Check which components each document actually shows before using it to discuss work on the property.</td></tr>
-                        </tbody>
-                    </table>
-                    <p>For example, if your deed says Lot 7B and an older plan shows one undivided Lot 7, the same driveway on both maps is only a clue. Ask the county which current lot contains the approved system and repair area.</p>
-                    <p>If you have both documents and the lot or drawing still does not match, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/pitt-county/", "NC", "Pitt County")}" data-record-help-cta data-track-click="nav" data-track-source-context="pitt_parcel_review" data-track-target-type="lead_form">request a free septic drawing review</a>. Include the parcel number and the detail you cannot reconcile. If you need someone to locate a tank or drainfield on site, say which component and why you need its position confirmed.</p>
-                </section>
-            @endif
             @if ("NC".equals(state.stateCode()) && "carteret-county".equals(countyPage.countySlug()))
                 <section id="bedroom-count">
                     <h2>Which bedroom count does the Carteret County septic permit support?</h2>
@@ -451,6 +434,24 @@
             @endif
             @template.tags.countySearchQuickStart(countyKey = countyPage.key(), recordHelpUrl = RecordHelpEntry.of("missing").link(countyPage.path(state.slug()), state.stateCode(), countyPage.countyName()))
         </details>
+    @endif
+
+    @if ("NC".equals(state.stateCode()) && "pitt-county".equals(countyPage.countySlug()))
+        <section class="container section section--tight" id="parcel-or-site-plan">
+            <h2>Does this Pitt County septic drawing belong to my lot?</h2>
+            <p>Start with the parcel in <a href="https://www.pittcountync.gov/1210/Real-Estate-Records">Pitt County’s Online Parcel Information System (OPIS)</a>. Search by address, owner or parcel number. Follow the deed or plat reference and write down the subdivision, lot and book/page when available. Compare those details with the heading and sketch on the septic file.</p>
+            <table>
+                <caption>What to request after a Pitt County parcel search</caption>
+                <thead><tr><th scope="col">What you found</th><th scope="col">Your next step</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">An OPIS map or recorded plat with lot lines only</th><td>Give <a href="https://www.pittcountync.gov/378/On-Site-Wastewater-Septic-Systems">Pitt County Environmental Health</a> the parcel number and legal lot. Ask for the septic permit and any approved drawing showing the initial drainfield and designated repair area. A blank space on a plat does not establish that it is available for a shed.</td></tr>
+                    <tr><th scope="row">A septic drawing with the right street but a different lot number</th><td>Send the permit number, the lot recorded on the drawing and the deed or plat reference for your lot. Ask which parcel the file serves and whether a later split or renumbering explains the difference. Keep the location unresolved until you can link the lots.</td></tr>
+                    <tr><th scope="row">The lot matches, but the sketch says “proposed”</th><td>Ask for the final installation record and any later repair drawing for that lot. Check which components each document actually shows before using it to discuss work on the property.</td></tr>
+                </tbody>
+            </table>
+            <p>For example, if your deed says Lot 7B and an older plan shows one undivided Lot 7, the same driveway on both maps is only a clue. Ask the county which current lot contains the approved system and repair area.</p>
+            <p>If you have both documents and the lot or drawing still does not match, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/pitt-county/", "NC", "Pitt County")}" data-record-help-cta data-track-click="nav" data-track-source-context="pitt_parcel_review" data-track-target-type="lead_form">request a free septic drawing review</a>. Include the parcel number and the detail you cannot reconcile. If you need someone to locate a tank or drainfield on site, say which component and why you need its position confirmed.</p>
+        </section>
     @endif
 
     @if (countyAccessProfile != null)
