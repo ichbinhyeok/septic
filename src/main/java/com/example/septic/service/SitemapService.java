@@ -145,7 +145,7 @@ public class SitemapService {
             Map.entry("/septic-records-checklist/north-carolina/brunswick-county/", "2026-12-22"),
             Map.entry("/septic-records-checklist/north-carolina/craven-county/", "2026-12-21"),
             Map.entry("/septic-records-checklist/north-carolina/pender-county/", "2026-12-20"),
-            Map.entry("/septic-records-checklist/north-carolina/pitt-county/", "2026-11-19"),
+            Map.entry("/septic-records-checklist/north-carolina/pitt-county/", "2026-12-25"),
             Map.entry("/septic-records-checklist/north-carolina/davidson-county/", "2026-12-09"),
             Map.entry("/septic-records-checklist/north-carolina/harnett-county/", "2026-12-05"),
             Map.entry("/septic-records-checklist/north-carolina/johnston-county/", "2026-12-12"),
