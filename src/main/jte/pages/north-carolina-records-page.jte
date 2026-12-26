@@ -68,6 +68,13 @@
         @endif
 
         <section class="section section--tight"><div class="container"><h2>Found your Pitt County parcel but still need the drainfield drawing?</h2><p>If OPIS shows the lot lines or the permit uses an older lot number, <a href="/septic-records-checklist/north-carolina/pitt-county/#parcel-or-site-plan">compare the Pitt County parcel and septic site plan</a> before deciding which record to request.</p></div></section>
+        <section class="section section--tight">
+            <div class="container">
+                <h2>Replacing a home in Iredell County?</h2>
+                <p>Once you find the operation permit, <a href="/septic-records-checklist/north-carolina/iredell-county/#replacement-home">compare the new floor plan and footprint with the septic record</a> to see when to ask about expansion, relocation or an existing system inspection.</p>
+            </div>
+        </section>
+
         <section class="tdec-workspace" id="nc-record-search" aria-labelledby="nc-workspace-title">
             <div class="container">
                 <header class="tdec-workspace__header">

@@ -90,7 +90,7 @@ public class SitemapService {
             Map.entry("/adu-septic-permit/", "2026-11-19"),
             Map.entry("/septic-final-approval-records/", "2026-10-11"),
             Map.entry("/septic-records-checklist/texas/hays-county/", "2026-10-11"),
-            Map.entry("/septic-records-checklist/north-carolina/iredell-county/", "2026-10-11"),
+            Map.entry("/septic-records-checklist/north-carolina/iredell-county/", "2026-12-27"),
             Map.entry("/septic-records-checklist/california/san-diego-county/", "2026-10-11"),
             Map.entry("/offer-prep-septic-file-check/", "2026-09-17"),
             Map.entry("/official-septic-lookup-tools/", "2026-10-11"),

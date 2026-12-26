@@ -436,6 +436,26 @@
         </details>
     @endif
 
+    @if ("NC".equals(state.stateCode()) && "iredell-county".equals(countyPage.countySlug()))
+        <section class="container section section--tight" id="replacement-home">
+            <h2>Can a replacement home use the existing septic system in Iredell County?</h2>
+            <p>Check two things before choosing the county application. How many bedrooms does the operation permit cover, and where will the new house sit relative to the system? Iredell County requires Environmental Health approval before the building permit, even if you plan to keep the same bedroom count.</p>
+            <p>Search the address in <a href="https://iredellcountync.mapgeo.io/datasets/properties">Iredell County GIS</a>, select the property and scroll to Septic Records in Property Information. Open the most recent operation permit for your lot. Compare the bedroom count with the floor plan and mark the proposed house footprint on a copy of the layout.</p>
+            <table>
+                <caption>Which Iredell County septic application fits your replacement home?</caption>
+                <thead><tr><th scope="col">What you find</th><th scope="col">What to ask Environmental Health for</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">The bedroom count fits and the proposed house appears clear of the system</th><td>Request existing system approval. Include the house dimensions and location so the county can check well and septic setbacks.</td></tr>
+                    <tr><th scope="row">The new home has more bedrooms than the permit allows</th><td>Ask for a Septic Expansion Improvement Permit, even if the house stays on its original footprint.</td></tr>
+                    <tr><th scope="row">The new footprint comes too close to the system</th><td>Ask about a Septic Relocation Improvement Permit. Flag any extra bedrooms at the same time. The county lists soil evaluations and backhoe pits for both expansion and relocation.</td></tr>
+                    <tr><th scope="row">No record turns up and both size and location are unknown</th><td>Apply for an Existing Septic System Inspection for the new home. After the visit, the specialist can tell you whether further evaluation is needed.</td></tr>
+                </tbody>
+            </table>
+            <p>For example, a wider three-bedroom home could extend toward the drainfield even when the old permit covers three bedrooms. Measure how far the new wall moves toward the field and show both footprints on your sketch. Use the <a href="https://www.iredellcountync.gov/DocumentCenter/View/21906/New-or-Replacement-Homes-with-Existing-Septic-Systems-2023">county replacement-home checklist</a> for site preparation and application steps.</p>
+            <p>If you found a permit but cannot tell which side of the house the field occupies, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/iredell-county/", "NC", "Iredell County")}" data-record-help-cta data-track-click="nav" data-track-source-context="iredell_replacement_review" data-track-target-type="lead_form">request a free drawing review</a>. Include the permit date and the change you plan to make. If you also need someone to locate the tank or field on site, specify which one.</p>
+        </section>
+    @endif
+
     @if ("NC".equals(state.stateCode()) && "pitt-county".equals(countyPage.countySlug()))
         <section class="container section section--tight" id="parcel-or-site-plan">
             <h2>Does this Pitt County septic drawing belong to my lot?</h2>
