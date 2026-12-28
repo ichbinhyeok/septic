@@ -29,7 +29,11 @@
         @template.tags.regionalRecordGoals(sourcePath = "/north-carolina-septic-permit-lookup/", stateCode = "NC", regionName = "North Carolina")
 
         <section class="section section--tight">
-            <div class="container"><h2>Searching in Ashe, Watauga or Alleghany?</h2><p><a href="/apphealthcare-septic-permit-search/">Use the AppHealthCare permit search and county instructions →</a></p></div>
+            <div class="container">
+                <h2>Searching in Ashe, Watauga or Alleghany?</h2>
+                <p><a href="/apphealthcare-septic-permit-search/">Use the AppHealthCare permit search and county instructions →</a></p>
+                <p>Found a Watauga County sketch marked “proposed”? <a href="/apphealthcare-septic-permit-search/#watauga-forms">Check which form confirms installation</a> before using the drawing to plan work in the yard.</p>
+            </div>
         </section>
 
         <div class="container record-evidence-band">

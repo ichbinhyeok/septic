@@ -63,6 +63,22 @@
             </aside>
         </div>
     </section>
+    <section class="section container" id="watauga-forms" aria-labelledby="watauga-forms-title">
+        <h2 id="watauga-forms-title">Which Watauga County form confirms the septic system was installed?</h2>
+        <p>After selecting <strong>View Forms</strong>, look for an <strong>Operation Permit</strong> for the house you are checking. If the owner used the private permitting process, look for an <strong>Authorization to Operate</strong>. Check the property and project on the form before relying on the date. A newer document may cover a different project on the same parcel.</p>
+        <table>
+            <caption>How to read the documents in a Watauga County septic file</caption>
+            <thead><tr><th scope="col">Form you found</th><th scope="col">What to check next</th></tr></thead>
+            <tbody>
+                <tr><th scope="row">Improvement Permit</th><td>AppHealthCare approved the site for the proposed system. Look for the later construction and operation documents for that project.</td></tr>
+                <tr><th scope="row">Authorization for Wastewater System Construction</th><td>This covers the approved plan. If you need the installed layout, ask for the Operation Permit and any final sketch.</td></tr>
+                <tr><th scope="row">Notice of Intent</th><td>Under the private process, this covers the site and construction stages. Request the corresponding Authorization to Operate.</td></tr>
+                <tr><th scope="row">Operation Permit or Authorization to Operate</th><td>Check the final approval against the house and lot. If the drawing is missing, give Watauga Environmental Health the permit number and date and ask for the associated layout and any later repair records.</td></tr>
+            </tbody>
+        </table>
+        <p>For example, if a seller gives you a Notice of Intent and a sketch showing a proposed drainfield, ask for the Authorization to Operate for that project before treating the sketch as the installed layout. <a href="https://www.apphealthcare.com/environmental-health/septic-system-program/">AppHealthCare describes both permit processes here.</a></p>
+        <p>If the forms show different locations, <a href="${RecordHelpEntry.of("review").link("/apphealthcare-septic-permit-search/", "NC", "Watauga County")}" data-record-help-cta data-track-click="nav" data-track-source-context="watauga_forms_review" data-track-target-type="lead_form">request a free review of your Watauga septic file</a>. Include the form titles and dates. If you need the tank or drainfield located on site, say which one you need confirmed.</p>
+    </section>
     <section class="section problem-faq">
         <div class="container problem-body__grid">
             <div><h2>Common search problems</h2>
