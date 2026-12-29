@@ -87,6 +87,21 @@
                     </table>
                     <p>Use the site preparation worksheet on page 3 of the <a href="https://www.randolphcountync.gov/DocumentCenter/View/4012/EH---Existing-System-Authorization-Application-PDF">Randolph County existing-system application</a>. If you cannot match a feature on the septic drawing to your lot, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/randolph-county/", "NC", "Randolph County")}" data-record-help-cta data-track-click="nav" data-track-source-context="randolph_garage_review" data-track-target-type="lead_form">ask for a free SepticPath drawing review</a>. Tell us which part of the footprint concerns you and whether you need the tank or drainfield located on site.</p>
                 </section>
+                <section id="backyard-pool">
+                    <h2>Which Randolph County septic application do I need for a backyard pool?</h2>
+                    <p>If your house already uses a septic system and the pool leaves it in place, Randolph County lists pools and decks under <strong>Existing System Authorization</strong>. The <a href="https://www.randolphcountync.gov/DocumentCenter/View/634/Environmental-Health-DENR3961-Pool-Permit-PDF">public swimming pool form</a> covers annual operating permits for public pools. For a private backyard project, use the septic layout to answer the questions below.</p>
+                    <table>
+                        <caption>How the stage of the septic work changes the application</caption>
+                        <thead><tr><th scope="col">What is on the lot?</th><th scope="col">Which county application fits?</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">An installed system that can stay in place</th><td>Use the <a href="https://www.randolphcountync.gov/DocumentCenter/View/4012/EH---Existing-System-Authorization-Application-PDF">Existing System Authorization application</a>. Show both the pool and the deck on the plan, with distances from two different property lines. Flag the proposed footprint to match.</td></tr>
+                            <tr><th scope="row">An installed component that would have to move</th><td>Ask about <strong>Expansion / Modification</strong>. Randolph County includes moving components for a property improvement even when the bedroom count stays the same.</td></tr>
+                            <tr><th scope="row">An approved septic plan with construction still pending</th><td>If the pool would change the approved system or repair area, request a <strong>Consultative Visit</strong> before system construction. Bring the approved drawing and the proposed change.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>For example, the pool shell might clear the drainfield while the deck extends into the area reserved for a future repair. Trace the outside edge of the deck on a copy of the drawing. Ask Environmental Health whether shifting that edge would preserve the repair area. See the <a href="https://www.randolphcountync.gov/397/On-Site-Water-Protection-Program">county’s septic application choices</a> and check with <a href="https://www.randolphcountync.gov/409/Central-Permitting">Central Permitting</a> about zoning and building requirements for your address.</p>
+                    <p>If the sketch only shows the tank or you cannot identify the repair area, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/randolph-county/", "NC", "Randolph County")}" data-record-help-cta data-track-click="nav" data-track-source-context="randolph_pool_review" data-track-target-type="lead_form">request a free septic drawing review</a>. Include the proposed pool and deck dimensions. If you need someone to locate the system on site, specify the tank, drainfield or both.</p>
+                </section>
                 <ul>
                     <li><a href="/randolph-county-subdivide-land-existing-septic/">Splitting a parcel with an existing septic system</a></li>
                     <li><a href="/randolph-county-septic-repair-permit/">Does your septic repair quote require a permit?</a></li>
