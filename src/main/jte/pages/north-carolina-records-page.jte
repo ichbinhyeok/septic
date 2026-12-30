@@ -56,6 +56,7 @@
                             </a>
                         @endfor
                     </nav>
+                    <p>Adding a room in Johnston County? <a href="/septic-records-checklist/north-carolina/johnston-county/#addition-documents">Compare the septic permit with your site and floor plans</a> before submitting the addition.</p>
                     @if (northCarolinaPriorityCountyRoutes.size() > 6)
                         <details class="nc-priority-routes__more">
                             <summary>More high-demand county routes</summary>
