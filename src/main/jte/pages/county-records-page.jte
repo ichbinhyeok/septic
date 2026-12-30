@@ -278,6 +278,21 @@
                 </section>
             @endif
             @if ("NC".equals(state.stateCode()) && "johnston-county".equals(countyPage.countySlug()))
+                <section id="addition-documents">
+                    <h2>Is the Johnston County septic search result enough for a home addition?</h2>
+                    <p>If you have only a permit number or status, ask for the permit copy and lot drawing. <a href="https://www.johnstonnc.gov/insp/content.cfm?pageid=137">Johnston County’s additions checklist</a> lists the Environmental Health permit, site plan and digital construction plans separately. Put the three side by side before you submit.</p>
+                    <table>
+                        <caption>What to compare before submitting an addition in Johnston County</caption>
+                        <thead><tr><th scope="col">Document</th><th scope="col">Check before you apply</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Environmental Health permit</th><td>Find the lot drawing, septic location and any well. If the search gives you a status without the drawing, call <a href="tel:+19199895180">919-989-5180</a> with the permit number and request the missing pages.</td></tr>
+                            <tr><th scope="row">Site plan</th><td>Compare the proposed addition with the septic and well locations. If the sketch leaves the drainfield unclear, ask for any installation or repair layout. Check which site plan instructions apply to your lot with the county or municipality.</td></tr>
+                            <tr><th scope="row">Digital floor plan</th><td>Check the room labels and count the bedrooms in the finished home, including existing ones. Compare that total with the bedroom count on the septic permit.</td></tr>
+                        </tbody>
+                    </table>
+                    <p>For example, converting an attached garage into a fourth bedroom can leave the house outline unchanged. If the permit shows three bedrooms, ask Environmental Health whether a later approval covers four or what review is needed. The <a href="https://www.johnstonnc.gov/insp/content.cfm?pageid=85">county building permit requirements</a> call for the bedroom counts to match.</p>
+                    <p>If the permit and plans disagree, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/johnston-county/", "NC", "Johnston County")}" data-record-help-cta data-track-click="nav" data-track-source-context="johnston_addition_review" data-track-target-type="lead_form">request a free review of the septic documents</a>. Include the permit date and proposed room use. If you also need someone to locate the tank or drainfield on site, specify which one.</p>
+                </section>
                 <section id="match-the-dwelling">
                     <h2>Does the Johnston County search result belong to your dwelling?</h2>
                     <p>The county’s <a href="https://www.johnstonnc.gov/envhealth/eh_permit_by_address1.cfm">septic and well address search</a> ignores a letter attached to the house number. For example, searching for a fictional address of 123A Main Street can return a record indexed under 123 Main. Before handing that result to a buyer or contractor, check which dwelling the file describes.</p>
