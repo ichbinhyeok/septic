@@ -80,7 +80,7 @@ class GrowthAssetRoutesRegressionTest {
     @Test void materialLastmodOnlyAdvancesTheEditedRoutes() throws Exception {
         String sitemap = page("/sitemap.xml") + page("/sitemap-county.xml");
         assertThat(sitemap).contains("/septic-records-checklist/indiana/</loc><lastmod>2026-11-18</lastmod>");
-        assertThat(sitemap).containsPattern(java.util.regex.Pattern.quote("/septic-records-checklist/north-carolina/guilford-county/") + "</loc>\\s*<lastmod>2026-10-05</lastmod>");
+        assertThat(sitemap).containsPattern(java.util.regex.Pattern.quote("/septic-records-checklist/north-carolina/guilford-county/") + "</loc>\\s*<lastmod>2026-12-31</lastmod>");
         assertThat(sitemap).containsPattern("/septic-records-checklist/north-carolina/union-county/</loc>\\s*<lastmod>2026-12-11</lastmod>");
         assertThat(sitemap).containsPattern("/septic-records-checklist/michigan/livingston-county/</loc>\\s*<lastmod>2026-11-18</lastmod>");
         assertThat(sitemap).containsPattern("/septic-records-checklist/north-carolina/lincoln-county/</loc>\\s*<lastmod>2026-12-17</lastmod>");

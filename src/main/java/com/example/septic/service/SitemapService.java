@@ -111,7 +111,7 @@ public class SitemapService {
             Map.entry("/septic-records-checklist/rhode-island/", "2026-10-21"),
             Map.entry("/septic-records-checklist/virginia/", "2026-10-21"),
             Map.entry("/septic-records-checklist/indiana/", "2026-11-18"),
-            Map.entry("/septic-records-checklist/north-carolina/guilford-county/", "2026-10-05"),
+            Map.entry("/septic-records-checklist/north-carolina/guilford-county/", "2026-12-31"),
             Map.entry("/north-carolina-septic-permit-lookup/", "2026-11-19"),
             Map.entry("/onlinerme-septic-records/", "2026-11-18"),
             Map.entry("/texas-ossf-records-search/", "2026-11-05"),
