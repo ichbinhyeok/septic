@@ -466,6 +466,24 @@
         </details>
     @endif
 
+    @if ("NC".equals(state.stateCode()) && "guilford-county".equals(countyPage.countySlug()))
+        <section class="container section section--tight" id="off-parcel-drainfield">
+            <h2>Why does my Guilford County septic drawing show the drainfield across the property line?</h2>
+            <p><a href="https://www.guilfordcountync.gov/government/departments-and-agencies/health-and-human-services-agency/public-health/environmental-health/site-wastewater">Guilford County Environmental Health</a> says a system can be on another property. Before relying on a drawing that crosses a boundary, check which house the permit serves and which parcel contains the field. Start with the house address in <a href="https://gisdv.guilfordcountync.gov/guilford/">Guilford GIS</a> and select <strong>Well &amp; Septic</strong>.</p>
+            <table>
+                <caption>Which record to check when the field appears outside your lot</caption>
+                <thead><tr><th scope="col">What the drawing shows</th><th scope="col">What to check next</th></tr></thead>
+                <tbody>
+                    <tr><th scope="row">A different house or lot number</th><td>Compare the permit address, subdivision and lot with your parcel. Give Environmental Health your REID, PIN and the permit number. Ask which dwelling the file serves before using its measurements.</td></tr>
+                    <tr><th scope="row">Your house, but an older boundary</th><td>Compare the dated sketch with the recorded plat. If the tract was divided, ask for the original installation drawing and any later repair plan indexed under the earlier parcel.</td></tr>
+                    <tr><th scope="row">A line leading to a second lot</th><td>Follow the labels to see whether the second lot contains the installed field or an area reserved for repairs. If the plan cites an easement, copy the book and page and look for the document through the <a href="https://www.guilfordcountync.gov/government/register-deeds/recording-and-real-estate">Guilford County Register of Deeds</a>.</td></tr>
+                </tbody>
+            </table>
+            <p>For example, if the sketch labels Lot 8 as the house and Lot 9 as the repair area, keep the working drainfield location open until you find the installed lines. Ask the county, “Which drawing shows the trenches serving Lot 8, and was a later repair recorded on Lot 9?”</p>
+            <p>If you have conflicting drawings, <a href="${RecordHelpEntry.of("review").link("/septic-records-checklist/north-carolina/guilford-county/", "NC", "Guilford County")}" data-record-help-cta data-track-click="nav" data-track-source-context="guilford_off_parcel_review" data-track-target-type="lead_form">request a free septic drawing review</a>. Include the two lot references and the date of each drawing. If you also need the tank or drainfield located on site, specify which component you need confirmed.</p>
+        </section>
+    @endif
+
     @if ("NC".equals(state.stateCode()) && "iredell-county".equals(countyPage.countySlug()))
         <section class="container section section--tight" id="replacement-home">
             <h2>Can a replacement home use the existing septic system in Iredell County?</h2>

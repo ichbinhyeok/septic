@@ -57,6 +57,7 @@
                         @endfor
                     </nav>
                     <p>Adding a room in Johnston County? <a href="/septic-records-checklist/north-carolina/johnston-county/#addition-documents">Compare the septic permit with your site and floor plans</a> before submitting the addition.</p>
+                    <p>Does the septic sketch point beyond your property line? <a href="/septic-records-checklist/north-carolina/guilford-county/#off-parcel-drainfield">Check which Guilford County lot contains the drainfield or repair area</a>.</p>
                     @if (northCarolinaPriorityCountyRoutes.size() > 6)
                         <details class="nc-priority-routes__more">
                             <summary>More high-demand county routes</summary>
